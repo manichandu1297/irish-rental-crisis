@@ -1,0 +1,292 @@
+location,location_group,is_dublin,avg_rent_latest,avg_rent_2015,growth_pct_since_2015
+"Foxrock, Dublin 18",Dublin,1,3633.19,2149.62,69.02
+"Goatstown, Dublin 14",Dublin,1,3146.34,1658.45,89.72
+"Blackrock, Dublin",Dublin,1,2705.63,1667.82,62.23
+"Killiney, Dublin",Dublin,1,2624.41,1654.37,58.64
+"Dalkey, Dublin",Dublin,1,2624.2,1908.13,37.53
+"Ballsbridge, Dublin 4",Dublin,1,2599.08,1797.83,44.57
+"Glenageary, Dublin",Dublin,1,2562.55,1635.99,56.64
+"Templeogue, Dublin 6W",Dublin,1,2559.0,1391.03,83.96
+"Churchtown, Dublin 14",Dublin,1,2503.55,1434.15,74.57
+"Booterstown, Dublin",Dublin,1,2498.95,1541.65,62.1
+"Pembroke, Dublin 4",Dublin,1,2457.93,1520.38,61.67
+"Spencer Dock, Dublin 1",Dublin,1,2393.78,1609.25,48.75
+"Sandymount, Dublin 4",Dublin,1,2393.76,1665.16,43.76
+"Sandyford, Dublin 18",Dublin,1,2380.26,1448.48,64.33
+"Dundrum, Dublin 16",Dublin,1,2378.7,1603.37,48.36
+"Stillorgan, Dublin",Dublin,1,2360.06,1583.29,49.06
+"Donnybrook, Dublin 4",Dublin,1,2347.08,1581.59,48.4
+"Malahide, Dublin",Dublin,1,2334.38,1503.56,55.26
+"Walkinstown, Dublin 12",Dublin,1,2320.73,1176.12,97.32
+"Sutton, Dublin 13",Dublin,1,2317.18,1378.79,68.06
+"Sandycove, Dublin",Dublin,1,2300.03,1401.21,64.15
+"Ballinteer, Dublin 16",Dublin,1,2291.61,1461.71,56.78
+"Clonskeagh, Dublin 14",Dublin,1,2253.24,1724.91,30.63
+"Baldoyle, Dublin 13",Dublin,1,2252.55,1200.08,87.7
+Dublin,Dublin,1,2233.56,1300.3,71.77
+"Lucan, Dublin",Dublin,1,2232.34,1114.71,100.26
+"Ringsend, Dublin 4",Dublin,1,2218.07,1408.61,57.47
+"Greystones, Wicklow",Commuter Belt,0,2216.48,1209.38,83.27
+"Merrion, Dublin 4",Dublin,1,2178.53,1470.98,48.1
+"Rathfarnham, Dublin 16",Dublin,1,2170.64,1368.45,58.62
+"Milltown, Dublin 6",Dublin,1,2160.99,1582.73,36.54
+"Citywest, Dublin 24",Dublin,1,2154.53,1122.21,91.99
+"Irishtown, Dublin 4",Dublin,1,2142.51,1415.72,51.34
+"Howth, Dublin",Dublin,1,2140.73,1305.84,63.94
+"Castleknock, Dublin 15",Dublin,1,2132.64,1318.66,61.73
+"Carrickmines, Dublin 18",Dublin,1,2126.71,1324.29,60.59
+"Cabinteely, Dublin 18",Dublin,1,2124.9,1349.44,57.47
+"Beaumont, Dublin 9",Dublin,1,2099.19,1170.68,79.31
+"Shankill, Dublin",Dublin,1,2095.75,1206.06,73.77
+"Knocklyon, Dublin 16",Dublin,1,2094.78,1400.74,49.55
+"Leopardstown, Dublin 18",Dublin,1,2087.84,1526.54,36.77
+"Dun Laoghaire, Dublin",Dublin,1,2085.75,1332.7,56.51
+"Harolds Cross, Dublin 6",Dublin,1,2083.74,1208.67,72.4
+"Artane, Dublin 5",Dublin,1,2082.68,1136.46,83.26
+"I.F.S.C., Dublin 1",Dublin,1,2079.97,2376.47,-12.48
+"Royal Canal Park, Dublin 15",Dublin,1,2078.27,1163.44,78.63
+"Islandbridge, Dublin 8",Dublin,1,2074.78,1397.49,48.46
+"Townsend Street, Dublin 2",Dublin,1,2066.92,1385.85,49.14
+"Firhouse, Dublin 24",Dublin,1,2066.71,1177.36,75.54
+"East Wall, Dublin 3",Dublin,1,2055.34,1160.07,77.17
+"Smithfield, Dublin 7",Dublin,1,2039.82,1346.06,51.54
+"Ranelagh, Dublin 6",Dublin,1,2033.06,1481.85,37.2
+"Portmarnock, Dublin",Dublin,1,2032.18,1153.85,76.12
+"Palmerstown, Dublin 20",Dublin,1,2013.69,1234.58,63.11
+"Santry, Dublin 9",Dublin,1,2012.25,1179.49,70.6
+"Bishopstown, Cork",Cork,0,2012.06,1068.71,88.27
+"Clonsilla, Dublin 15",Dublin,1,1996.74,1120.56,78.19
+"Ballycullen, Dublin 24",Dublin,1,1993.82,1168.46,70.64
+"Drimnagh, Dublin 12",Dublin,1,1992.74,1179.56,68.94
+"Raheny, Dublin 5",Dublin,1,1988.24,1180.92,68.36
+"Saggart, Dublin",Dublin,1,1961.36,1121.96,74.82
+"Clontarf, Dublin 3",Dublin,1,1948.5,1248.74,56.04
+"Pearse Street, Dublin 2",Dublin,1,1946.69,1262.69,54.17
+"Lusk, Dublin",Dublin,1,1943.6,1043.88,86.19
+"Stepaside, Dublin 18",Dublin,1,1940.81,1265.69,53.34
+"Crumlin, Dublin 12",Dublin,1,1931.25,1119.37,72.53
+"Ballyfermot, Dublin 10",Dublin,1,1930.28,972.54,98.48
+"Ashtown, Dublin 15",Dublin,1,1922.08,1186.62,61.98
+"Inchicore, Dublin 8",Dublin,1,1915.8,1123.07,70.59
+"Ongar, Dublin 15",Dublin,1,1908.64,1038.16,83.85
+"Clonee, Meath",Commuter Belt,0,1906.43,952.41,100.17
+"Balgriffin, Dublin 13",Dublin,1,1905.06,1308.76,45.56
+"Glasnevin, Dublin 9",Dublin,1,1900.46,1120.8,69.56
+"Swords, Dublin",Dublin,1,1893.7,1132.7,67.18
+"Barna, Galway",Galway,0,1886.75,920.96,104.87
+"Parnell Street, Dublin 1",Dublin,1,1886.29,1237.88,52.38
+"Terenure, Dublin 6W",Dublin,1,1882.68,1347.3,39.74
+"Blanchardstown, Dublin 15",Dublin,1,1880.69,1098.71,71.17
+"Clongriffin, Dublin 13",Dublin,1,1879.71,1122.14,67.51
+"Malahide Road, Dublin 17",Dublin,1,1871.97,1082.73,72.89
+"Naas, Kildare",Commuter Belt,0,1871.93,964.48,94.09
+"Finglas, Dublin 11",Dublin,1,1868.3,1073.24,74.08
+"Cork Street, Dublin 8",Dublin,1,1867.85,1105.32,68.99
+"Monkstown, Dublin",Dublin,1,1863.61,1217.48,53.07
+"Skerries, Dublin",Dublin,1,1841.83,1070.04,72.13
+"Kimmage, Dublin 12",Dublin,1,1840.2,1186.7,55.07
+"North Strand, Dublin 3",Dublin,1,1837.34,1052.42,74.58
+"Rush, Dublin",Dublin,1,1835.94,1002.63,83.11
+"Maynooth, Kildare",Commuter Belt,0,1833.99,1122.97,63.32
+"Portobello, Dublin 8",Dublin,1,1826.1,1047.11,74.39
+"Tallaght, Dublin 24",Dublin,1,1823.43,1125.16,62.06
+"Annacotty, Limerick",Other,0,1822.68,848.36,114.85
+"Clonee, Dublin 15",Dublin,1,1815.01,1113.43,63.01
+"Kilmainham , Dublin 8",Dublin,1,1806.02,1166.89,54.77
+"Mulhuddart, Dublin 15",Dublin,1,1799.95,984.75,82.78
+"Rathcoole, Dublin",Dublin,1,1799.72,997.51,80.42
+"Christchurch, Dublin 8",Dublin,1,1796.08,1135.88,58.12
+"Clondalkin, Dublin 22",Dublin,1,1795.96,1023.58,75.46
+"Rathmines, Dublin 6",Dublin,1,1795.8,1213.67,47.96
+"Drogheda, Meath",Commuter Belt,0,1792.78,826.06,117.03
+"Porterstown, Dublin 15",Dublin,1,1784.66,1113.62,60.26
+"Celbridge, Kildare",Commuter Belt,0,1780.04,1048.41,69.78
+"Leixlip, Kildare",Commuter Belt,0,1778.25,1091.92,62.86
+"Kill, Kildare",Commuter Belt,0,1775.28,917.16,93.56
+"Rialto, Dublin 8",Dublin,1,1767.55,1061.69,66.48
+"Whitehall, Dublin 9",Dublin,1,1757.21,1203.26,46.04
+"Drumcondra, Dublin 3",Dublin,1,1750.89,1209.89,44.71
+"Dunboyne, Meath",Commuter Belt,0,1750.32,1041.21,68.1
+"Ratoath, Meath",Commuter Belt,0,1747.6,961.68,81.72
+"North Circular Road, Dublin 7",Dublin,1,1743.91,897.45,94.32
+Galway City,Galway,0,1729.66,842.7,105.25
+"Delgany, Wicklow",Commuter Belt,0,1729.59,1118.68,54.61
+"Chapelizod, Dublin 20",Dublin,1,1729.53,1064.73,62.44
+"Dunshaughlin, Meath",Commuter Belt,0,1728.56,767.89,125.11
+"Castletroy, Limerick",Other,0,1717.08,687.27,149.84
+"Donabate, Dublin",Dublin,1,1707.8,951.36,79.51
+"Kinsale, Cork",Cork,0,1701.76,849.02,100.44
+"South Circular Road, Dublin 8",Dublin,1,1693.78,1012.29,67.32
+Wicklow,Commuter Belt,0,1645.04,891.69,84.49
+"Balbriggan, Dublin",Dublin,1,1639.61,877.17,86.92
+"Summerhill, Dublin 1",Dublin,1,1638.73,887.13,84.72
+"Fairview, Dublin 3",Dublin,1,1637.68,1041.46,57.25
+Cork City,Cork,0,1636.29,879.89,85.97
+"Ashbourne, Meath",Commuter Belt,0,1602.17,993.65,61.24
+"Bohermore, Galway",Galway,0,1602.15,922.31,73.71
+Wicklow Town,Commuter Belt,0,1596.05,861.49,85.27
+"Claregalway, Galway",Galway,0,1592.07,747.17,113.08
+"Rathgar, Dublin 6",Dublin,1,1591.72,1247.39,27.6
+"Blackrock, Cork",Cork,0,1589.97,922.82,72.29
+"Clonliffe, Dublin 3",Dublin,1,1589.97,866.51,83.49
+Limerick City,Other,0,1584.08,644.89,145.64
+Kildare,Commuter Belt,0,1574.97,871.39,80.74
+"Dooradoyle, Limerick",Other,0,1545.88,726.22,112.87
+"Carrigaline, Cork",Cork,0,1544.25,841.34,83.55
+"Ballincollig, Cork",Cork,0,1541.53,916.73,68.16
+"Bettystown, Meath",Commuter Belt,0,1538.63,743.67,106.9
+"Bray, Wicklow",Commuter Belt,0,1528.98,1055.69,44.83
+"Blessington, Wicklow",Commuter Belt,0,1523.38,952.94,59.86
+"Templars Hall, Waterford",Other,0,1522.88,797.67,90.92
+"Ballina, Tipperary",Other,0,1520.24,693.13,119.33
+"Athlone, Roscommon",Other,0,1514.65,596.64,153.86
+"Clane, Kildare",Commuter Belt,0,1510.9,896.18,68.59
+"Doughiska, Galway",Galway,0,1493.78,788.33,89.49
+Galway,Galway,0,1493.12,733.72,103.5
+"Moycullen, Galway",Galway,0,1492.91,668.38,123.36
+"Blarney, Cork",Cork,0,1491.36,769.32,93.85
+"Carrigtwohill, Cork",Cork,0,1479.56,768.66,92.49
+"Ballybane, Galway",Galway,0,1478.37,735.3,101.06
+"Cabra, Dublin 7",Dublin,1,1468.78,971.67,51.16
+"Glanmire, Cork",Cork,0,1468.44,838.4,75.15
+"Sallins, Kildare",Commuter Belt,0,1460.89,914.69,59.71
+Meath,Commuter Belt,0,1453.13,751.97,93.24
+"Ballinode, Sligo",Other,0,1445.73,874.26,65.37
+"Kilcullen, Kildare",Commuter Belt,0,1435.58,843.33,70.23
+"Drogheda, Louth",Commuter Belt,0,1431.0,723.79,97.71
+Cork,Cork,0,1428.17,750.82,90.21
+"Duleek, Meath",Commuter Belt,0,1425.98,740.1,92.67
+Limerick,Other,0,1419.47,605.81,134.31
+"Kilcock, Kildare",Commuter Belt,0,1405.02,887.88,58.24
+"Navan, Meath",Commuter Belt,0,1393.46,731.11,90.6
+Louth,Commuter Belt,0,1378.09,671.93,105.09
+"Trim, Meath",Commuter Belt,0,1366.4,708.69,92.81
+"Headford, Galway",Galway,0,1365.35,827.84,64.93
+"Monasterevin, Kildare",Commuter Belt,0,1352.98,697.08,94.09
+Kildare Town,Commuter Belt,0,1345.08,743.18,80.99
+"Oranmore, Galway",Galway,0,1342.67,791.54,69.63
+"Killarney, Kerry",Other,0,1338.79,655.16,104.35
+"Newbridge, Kildare",Commuter Belt,0,1337.15,826.48,61.79
+"Passage West, Cork",Cork,0,1330.46,718.36,85.21
+"Dundalk, Louth",Commuter Belt,0,1327.43,648.42,104.72
+"Killaloe, Clare",Other,0,1327.25,563.3,135.62
+"Athenry, Galway",Galway,0,1327.12,649.76,104.25
+"Midleton, Cork",Cork,0,1314.87,714.33,84.07
+"Arklow, Wicklow",Commuter Belt,0,1301.48,640.87,103.08
+"Gorey, Wexford",Other,0,1299.94,617.36,110.56
+"Thomastown, Kilkenny",Other,0,1287.88,618.35,108.28
+"Tuam, Galway",Galway,0,1275.07,533.74,138.89
+"Tullow, Carlow",Other,0,1272.37,574.87,121.33
+"Athlone, Westmeath",Commuter Belt,0,1267.45,644.3,96.72
+"Athy, Kildare",Commuter Belt,0,1266.04,598.96,111.37
+"Blackpool, Cork",Cork,0,1262.93,775.84,62.78
+"Dock Road, Limerick",Other,0,1252.42,522.28,139.8
+"Castlebar, Mayo",Other,0,1245.4,508.87,144.74
+"Tullamore, Offaly",Other,0,1245.0,545.93,128.05
+"Oughterard, Galway",Galway,0,1243.65,564.16,120.44
+"Portlaoise, Laois",Other,0,1242.04,595.56,108.55
+"Gort, Galway",Galway,0,1240.83,554.2,123.9
+Westmeath,Commuter Belt,0,1235.89,563.78,119.21
+"Athboy, Meath",Commuter Belt,0,1234.35,628.29,96.46
+"Westport, Mayo",Other,0,1232.81,620.83,98.57
+"Mallow, Cork",Cork,0,1226.41,609.14,101.33
+Laois,Other,0,1225.36,543.25,125.56
+"Virginia, Cavan",Other,0,1222.66,531.32,130.12
+Waterford City,Other,0,1203.65,560.54,114.73
+"Tramore, Waterford",Other,0,1197.74,531.08,125.53
+Carlow Town,Other,0,1196.6,634.18,88.68
+"Clonakilty, Cork",Cork,0,1195.8,643.83,85.73
+Carlow,Other,0,1195.09,590.64,102.34
+Cavan Town,Other,0,1193.94,489.51,143.91
+"Cobh, Cork",Cork,0,1186.84,670.17,77.1
+"Loughrea, Galway",Galway,0,1182.21,543.17,117.65
+"Mullingar, Westmeath",Commuter Belt,0,1182.16,531.08,122.6
+"Kells, Meath",Commuter Belt,0,1180.66,621.86,89.86
+"Edenderry, Offaly",Other,0,1179.18,574.92,105.1
+"Tralee, Kerry",Other,0,1172.05,552.82,112.01
+"Dungarvan, Waterford",Other,0,1164.04,551.61,111.03
+Waterford,Other,0,1163.53,542.27,114.57
+Offaly,Other,0,1162.64,526.4,120.87
+Kilkenny,Other,0,1155.43,619.83,86.41
+"Tubbercurry, Sligo",Other,0,1155.27,410.91,181.15
+"Mountmellick, Laois",Other,0,1149.75,485.77,136.69
+"Ballinasloe, Galway",Galway,0,1148.68,491.13,133.89
+"Shannon, Clare",Other,0,1147.01,570.86,100.93
+"Macroom, Cork",Cork,0,1143.19,610.02,87.4
+"Kenmare, Kerry",Other,0,1142.41,523.09,118.4
+"Ardee, Louth",Commuter Belt,0,1139.47,611.28,86.41
+"Ballisodare, Sligo",Other,0,1137.6,505.43,125.08
+"Bandon, Cork",Cork,0,1134.8,697.14,62.78
+"Edgeworthstown, Longford",Other,0,1130.24,417.81,170.52
+Wexford,Other,0,1120.91,547.73,104.65
+"Carrickmacross, Monaghan",Other,0,1115.27,542.6,105.54
+"Kingscourt, Cavan",Other,0,1115.0,484.38,130.19
+"Kanturk, Cork",Cork,0,1112.96,514.2,116.44
+Sligo Town,Other,0,1109.89,599.3,85.2
+Kerry,Other,0,1109.11,535.79,107.0
+"Clonmel, Tipperary",Other,0,1108.13,576.17,92.33
+"Letterkenny, Donegal",Other,0,1102.13,445.07,147.63
+"Fermoy, Cork",Cork,0,1096.87,590.17,85.86
+Sligo,Other,0,1094.79,647.14,69.17
+Longford,Other,0,1092.94,416.92,162.15
+"Newcastle West, Limerick",Other,0,1088.17,495.88,119.44
+"Youghal, Cork",Cork,0,1085.42,563.34,92.68
+"Killorglin, Kerry",Other,0,1084.75,544.27,99.3
+"New Ross, Wexford",Other,0,1078.04,521.59,106.68
+Longford Town,Other,0,1077.73,433.99,148.33
+"Dunmanway, Cork",Cork,0,1076.81,583.64,84.5
+"Nenagh, Tipperary",Other,0,1074.6,519.39,106.9
+"Enniscorthy, Wexford",Other,0,1071.75,518.8,106.58
+"Moate, Westmeath",Commuter Belt,0,1061.94,516.17,105.73
+Cavan,Other,0,1061.44,439.98,141.25
+Roscommon,Other,0,1056.31,442.75,138.58
+"Listowel, Kerry",Other,0,1053.67,460.24,128.94
+"Ballymahon, Longford",Other,0,1052.51,400.44,162.84
+"Charleville, Cork",Cork,0,1040.66,559.25,86.08
+"Mitchelstown, Cork",Cork,0,1037.89,524.25,97.98
+Clare,Other,0,1032.91,502.4,105.6
+Mayo,Other,0,1032.16,495.15,108.45
+"Claremorris, Mayo",Other,0,1018.49,482.54,111.07
+Roscommon Town,Other,0,1012.63,530.36,90.93
+Monaghan,Other,0,1011.07,489.88,106.39
+"Kilmallock, Limerick",Other,0,1010.28,515.66,95.92
+"Portarlington, Laois",Other,0,1008.88,515.79,95.6
+"Ballymote, Sligo",Other,0,1008.72,443.48,127.46
+"Carrick-On-Shannon, Leitrim",Other,0,1004.24,457.94,119.3
+Monaghan Town,Other,0,1001.26,525.54,90.52
+"Cashel, Tipperary",Other,0,1001.07,501.97,99.43
+"Ballina, Mayo",Other,0,992.87,522.74,89.94
+"Ennis, Clare",Other,0,987.77,519.44,90.16
+"Castleisland, Kerry",Other,0,986.23,487.38,102.35
+Tipperary,Other,0,985.05,514.56,91.44
+"Skibbereen, Cork",Cork,0,982.23,473.5,107.44
+"Bailieborough, Cavan",Other,0,979.37,427.46,129.11
+"Ballybay, Monaghan",Other,0,976.46,411.25,137.44
+"Castleblayney, Monaghan",Other,0,975.2,479.45,103.4
+"Boyle, Roscommon",Other,0,971.05,413.27,134.97
+Leitrim,Other,0,970.35,419.7,131.2
+"Templemore, Tipperary",Other,0,969.95,469.82,106.45
+"Portumna, Galway",Galway,0,969.14,410.83,135.9
+"Ballyjamesduff, Cavan",Other,0,968.56,516.05,87.69
+"Thurles, Tipperary",Other,0,966.19,521.68,85.21
+"Carrick-On-Suir, Tipperary",Other,0,964.32,557.69,72.91
+"Bunclody, Wexford",Other,0,948.16,514.55,84.27
+"Ballinrobe, Mayo",Other,0,932.16,486.74,91.51
+"Bantry, Cork",Cork,0,927.72,526.75,76.12
+"Birr, Offaly",Other,0,925.65,510.0,81.5
+"Castlerea, Roscommon",Other,0,909.2,406.08,123.9
+"Lifford, Donegal",Other,0,907.92,408.34,122.34
+Donegal,Other,0,902.07,416.89,116.38
+"Cootehill, Cavan",Other,0,889.84,450.34,97.59
+Tipperary Town,Other,0,882.52,506.85,74.12
+"Roscrea, Tipperary",Other,0,851.33,528.09,61.21
+"Stranorlar, Donegal",Other,0,849.69,396.9,114.08
+"Belturbet, Cavan",Other,0,835.17,399.36,109.13
+"Ballybofey, Donegal",Other,0,828.28,444.71,86.25
+"Cahir, Tipperary",Other,0,826.61,517.75,59.65
+Donegal Town,Other,0,823.4,469.38,75.42
+"Kilrush, Clare",Other,0,822.12,439.46,87.08
+"Ballyhaunis, Mayo",Other,0,812.17,429.53,89.08
+"Buncrana, Donegal",Other,0,810.8,440.13,84.22
+"Ballaghaderreen, Roscommon",Other,0,781.81,343.8,127.4
+"Carndonagh, Donegal",Other,0,725.22,388.14,86.84

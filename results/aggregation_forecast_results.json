@@ -1,0 +1,39 @@
+{
+  "dublin_rtb_aggregate": {
+    "2015Q1_eur": 1217.84,
+    "2025Q2_eur": 2142.33,
+    "growth_pct": 75.9,
+    "premium_vs_county_mean_2025Q2_pct": 66.0
+  },
+  "forecast_holdout_last_8_quarters": {
+    "ARIMA(2,1,2)": {
+      "MAE_eur": 77.23,
+      "RMSE_eur": 85.59
+    },
+    "ETS damped trend": {
+      "MAE_eur": 84.07,
+      "RMSE_eur": 92.99
+    },
+    "Naive last value": {
+      "MAE_eur": 137.38,
+      "RMSE_eur": 152.7
+    }
+  },
+  "forecast": {
+    "model": "ARIMA(2,1,2) refit on all 42 quarters",
+    "horizon": "12 quarters: 2025Q3 to 2028Q2",
+    "2028Q2_forecast_eur": 1600.81,
+    "2028Q2_95ci_eur": [
+      1445.32,
+      1756.29
+    ]
+  },
+  "county_mean": {
+    "definition": "unweighted mean of 26 county RTB aggregates, All bedrooms, All property types; not population-weighted",
+    "2015Q1_eur": 619.73,
+    "2025Q2_eur": 1290.68,
+    "growth_pct_2015Q1_to_2025Q2": 108.3,
+    "county_median_2025Q2_eur": 1187.71,
+    "quarters": 42
+  }
+}

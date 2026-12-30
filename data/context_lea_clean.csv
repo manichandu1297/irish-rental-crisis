@@ -1,0 +1,1329 @@
+Year,LEA,HAP_Properties,Area,County,Median_Gross_Income,Rent_Pct_Disposable_Income,Pct_Tenants_Over30pct
+2015,"Borris-In-Ossory-Mountmellick, Laois",0.0,Borris-In-Ossory-Mountmellick,Laois,45467,21.0,31.5
+2015,"Portlaoise, Laois",0.0,Portlaoise,Laois,49474,21.6,31.4
+2015,"Graiguecullen -Portarlington, Laois",0.0,Graiguecullen -Portarlington,Laois,51499,20.3,26.6
+2015,"Carlow, Carlow",48.0,Carlow,Carlow,47541,24.0,35.9
+2015,"Tullow, Carlow",18.0,Tullow,Carlow,46300,17.5,22.3
+2015,"Muinebeag, Carlow",13.0,Muinebeag,Carlow,46502,18.5,13.9
+2015,"Manorhamilton, Leitrim",0.0,Manorhamilton,Leitrim,40399,15.6,22.9
+2015,"Ballinamore, Leitrim",0.0,Ballinamore,Leitrim,41374,14.4,13.8
+2015,"Carrick-On-Shannon, Leitrim",0.0,Carrick-On-Shannon,Leitrim,46104,17.7,19.5
+2015,"Newcastle West, Limerick",119.0,Newcastle West,Limerick,48515,16.6,23.4
+2015,"Adare-Rathkeale, Limerick",65.0,Adare-Rathkeale,Limerick,55724,18.7,25.4
+2015,"Cappamore-Kilmallock, Limerick",128.0,Cappamore-Kilmallock,Limerick,46324,20.0,23.4
+2015,"Limerick City West, Limerick",335.0,Limerick City West,Limerick,60320,23.8,36.0
+2015,"Limerick City North, Limerick",232.0,Limerick City North,Limerick,52681,25.9,39.3
+2015,"Limerick City East, Limerick",106.0,Limerick City East,Limerick,58928,24.0,38.3
+2015,"Granard, Longford",0.0,Granard,Longford,45120,15.4,12.0
+2015,"Ballymahon, Longford",0.0,Ballymahon,Longford,49416,18.7,26.0
+2015,"Longford, Longford",0.0,Longford,Longford,47015,17.9,23.4
+2015,"Dundalk-Carlingford, Louth",164.0,Dundalk-Carlingford,Louth,44601,24.2,35.1
+2015,"Dundalk South, Louth",205.0,Dundalk South,Louth,46343,25.0,34.8
+2015,"Ardee, Louth",37.0,Ardee,Louth,48736,22.8,33.8
+2015,"Drogheda Rural, Louth",32.0,Drogheda Rural,Louth,52602,22.1,31.6
+2015,"Drogheda Urban, Louth",173.0,Drogheda Urban,Louth,49129,24.2,35.7
+2015,"Ballina, Mayo",0.0,Ballina,Mayo,44340,18.1,26.7
+2015,"Claremorris, Mayo",0.0,Claremorris,Mayo,45926,16.0,16.9
+2015,"Castlebar, Mayo",0.0,Castlebar,Mayo,47704,19.4,27.7
+2015,"Belmullet, Mayo",0.0,Belmullet,Mayo,38848,15.8,34.1
+2015,"Westport, Mayo",0.0,Westport,Mayo,44380,21.2,31.8
+2015,"Swinford, Mayo",0.0,Swinford,Mayo,40647,16.2,20.8
+2015,"Kells, Meath",0.0,Kells,Meath,46834,20.5,29.2
+2015,"Laytown-Bettystown, Meath",0.0,Laytown-Bettystown,Meath,51367,23.8,32.7
+2015,"Ashbourne, Meath",0.0,Ashbourne,Meath,55010,25.4,38.6
+2015,"Ratoath, Meath",0.0,Ratoath,Meath,60831,26.9,42.6
+2015,"Trim, Meath",0.0,Trim,Meath,52565,24.5,36.5
+2015,"Navan, Meath",5.0,Navan,Meath,51685,24.4,37.3
+2015,"Monaghan, Monaghan",80.0,Monaghan,Monaghan,41917,17.6,24.6
+2015,"Carrickmacross-Castleblayney, Monaghan",53.0,Carrickmacross-Castleblayney,Monaghan,43376,17.1,21.2
+2015,"Ballybay-Clones, Monaghan",35.0,Ballybay-Clones,Monaghan,44302,16.1,15.3
+2015,"Birr, Offaly",22.0,Birr,Offaly,45747,18.9,25.2
+2015,"Tullamore, Offaly",48.0,Tullamore,Offaly,47754,20.3,26.1
+2015,"Edenderry, Offaly",9.0,Edenderry,Offaly,46887,20.0,27.3
+2015,"Boyle, Roscommon",0.0,Boyle,Roscommon,45026,16.3,20.0
+2015,"Roscommon, Roscommon",0.0,Roscommon,Roscommon,46872,18.2,23.4
+2015,"Athlone, Roscommon",0.0,Athlone,Roscommon,49403,16.7,17.4
+2015,"Ballymote-Tobercurry, Sligo",0.0,Ballymote-Tobercurry,Sligo,42678,17.8,23.6
+2015,"Sligo-Drumcliff, Sligo",0.0,Sligo-Drumcliff,Sligo,49270,21.4,30.7
+2015,"Sligo-Strandhill, Sligo",0.0,Sligo-Strandhill,Sligo,49790,23.3,35.5
+2015,"Cavan-Belturbet, Cavan",0.0,Cavan-Belturbet,Cavan,45980,17.4,23.7
+2015,"Bailieborough-Cootehill, Cavan",0.0,Bailieborough-Cootehill,Cavan,42951,16.2,18.4
+2015,"Ballyjamesduff, Cavan",0.0,Ballyjamesduff,Cavan,42362,16.0,20.6
+2015,"Nenagh, Tipperary",23.0,Nenagh,Tipperary,42984,18.6,24.1
+2015,"Roscrea-Templemore, Tipperary",11.0,Roscrea-Templemore,Tipperary,44741,18.4,25.9
+2015,"Carrick-On-Suir, Tipperary",15.0,Carrick-On-Suir,Tipperary,41835,16.9,16.3
+2015,"Clonmel, Tipperary",23.0,Clonmel,Tipperary,49516,17.9,23.5
+2015,"Cashel-Tipperary, Tipperary",46.0,Cashel-Tipperary,Tipperary,46704,19.7,24.0
+2015,"Newport, Tipperary",10.0,Newport,Tipperary,47502,18.4,23.5
+2015,"Thurles, Tipperary",34.0,Thurles,Tipperary,46548,17.9,21.7
+2015,"Cahir, Tipperary",14.0,Cahir,Tipperary,47542,17.3,21.2
+2015,"Dungarvan, Waterford",89.0,Dungarvan,Waterford,50231,21.3,31.2
+2015,"Portlaw-Kilmacthomas, Waterford",34.0,Portlaw-Kilmacthomas,Waterford,49241,18.0,31.4
+2015,"Lismore, Waterford",30.0,Lismore,Waterford,41728,18.2,27.3
+2015,"Tramore-Waterford City West, Waterford",218.0,Tramore-Waterford City West,Waterford,45552,24.5,38.8
+2015,"Waterford City South, Waterford",136.0,Waterford City South,Waterford,48101,26.9,43.7
+2015,"Waterford City East, Waterford",80.0,Waterford City East,Waterford,49998,20.3,26.4
+2015,"Athlone, Westmeath",0.0,Athlone,Westmeath,51259,22.4,32.6
+2015,"Moate, Westmeath",0.0,Moate,Westmeath,45844,21.8,34.5
+2015,"Kinnegad, Westmeath",0.0,Kinnegad,Westmeath,46670,17.4,16.6
+2015,"Mullingar, Westmeath",0.0,Mullingar,Westmeath,51704,22.4,30.2
+2015,"Gorey, Wexford",0.0,Gorey,Wexford,44322,22.1,33.8
+2015,"Kilmuckridge, Wexford",0.0,Kilmuckridge,Wexford,42631,17.7,24.3
+2015,"New Ross, Wexford",0.0,New Ross,Wexford,43581,18.4,25.1
+2015,"Rosslare, Wexford",0.0,Rosslare,Wexford,43101,19.2,26.3
+2015,"Wexford, Wexford",0.0,Wexford,Wexford,47330,21.1,26.7
+2015,"Enniscorthy, Wexford",0.0,Enniscorthy,Wexford,44953,20.4,30.0
+2015,"Baltinglass, Wicklow",0.0,Baltinglass,Wicklow,45542,23.8,37.8
+2015,"Bray West, Wicklow",0.0,Bray West,Wicklow,59135,27.4,40.6
+2015,"Greystones, Wicklow",0.0,Greystones,Wicklow,58560,25.9,38.5
+2015,"Wicklow, Wicklow",0.0,Wicklow,Wicklow,48764,24.5,38.4
+2015,"Arklow, Wicklow",0.0,Arklow,Wicklow,43790,24.1,37.3
+2015,"Bray East, Wicklow",0.0,Bray East,Wicklow,55003,27.8,46.0
+2015,"Rush-Lusk, Fingal",0.0,Rush-Lusk,Fingal,54212,26.9,42.9
+2015,"Swords, Fingal",0.0,Swords,Fingal,59046,28.9,46.5
+2015,"Blanchardstown-Mulhuddart, Fingal",0.0,Blanchardstown-Mulhuddart,Fingal,56261,26.6,40.5
+2015,"Castleknock, Fingal",0.0,Castleknock,Fingal,67900,26.0,39.2
+2015,"Howth-Malahide, Fingal",0.0,Howth-Malahide,Fingal,63297,29.5,48.5
+2015,"Stillorgan, Dún Laoghaire-Rathdown",0.0,Stillorgan,Dún Laoghaire-Rathdown,72329,27.7,44.6
+2015,"Dundrum, Dún Laoghaire-Rathdown",0.0,Dundrum,Dún Laoghaire-Rathdown,67292,27.9,45.7
+2015,"Glencullen-Sandyford, Dún Laoghaire-Rathdown",0.0,Glencullen-Sandyford,Dún Laoghaire-Rathdown,69609,28.5,46.6
+2015,"Killiney-Shankill, Dún Laoghaire-Rathdown",0.0,Killiney-Shankill,Dún Laoghaire-Rathdown,65660,27.9,44.4
+2015,"Dún Laoghaire, Dún Laoghaire-Rathdown",0.0,Dún Laoghaire,Dún Laoghaire-Rathdown,63051,29.3,48.4
+2015,"Blackrock, Dún Laoghaire-Rathdown",0.0,Blackrock,Dún Laoghaire-Rathdown,67839,29.1,47.7
+2015,"Lucan, South Dublin",41.0,Lucan,South Dublin,60221,26.6,42.9
+2015,"Tallaght Central, South Dublin",137.0,Tallaght Central,South Dublin,49739,28.2,47.3
+2015,"Rathfarnham-Templeogue, South Dublin",7.0,Rathfarnham-Templeogue,South Dublin,63746,26.7,40.3
+2015,"Firhouse-Bohernabreena, South Dublin",36.0,Firhouse-Bohernabreena,South Dublin,59457,26.7,42.4
+2015,"Tallaght South, South Dublin",123.0,Tallaght South,South Dublin,53151,26.3,37.6
+2015,"Clondalkin, South Dublin",140.0,Clondalkin,South Dublin,54074,26.4,40.4
+2015,"Balbriggan, Fingal",0.0,Balbriggan,Fingal,52273,25.8,40.2
+2015,"Ongar, Fingal",0.0,Ongar,Fingal,54181,27.5,42.5
+2015,"Palmerstown-Fonthill, South Dublin",59.0,Palmerstown-Fonthill,South Dublin,53529,27.6,44.6
+2015,"Ballymun-Finglas, Dublin City",0.0,Ballymun-Finglas,Dublin City,50912,28.6,46.4
+2015,"Cabra-Glasnevin, Dublin City",0.0,Cabra-Glasnevin,Dublin City,62882,29.2,47.8
+2015,"Ballyfermot-Drimnagh, Dublin City",8.0,Ballyfermot-Drimnagh,Dublin City,58965,28.4,45.9
+2015,"Kimmage-Rathmines, Dublin City",0.0,Kimmage-Rathmines,Dublin City,67803,29.2,47.7
+2015,"Pembroke, Dublin City",0.0,Pembroke,Dublin City,75986,28.0,44.6
+2015,"South East Inner City, Dublin City",0.0,South East Inner City,Dublin City,75165,29.2,48.1
+2015,"North Inner City, Dublin City",10.0,North Inner City,Dublin City,61768,31.1,53.1
+2015,"Clontarf, Dublin City",0.0,Clontarf,Dublin City,64296,28.1,44.8
+2015,"Donaghmede, Dublin City",0.0,Donaghmede,Dublin City,52664,27.0,42.4
+2015,"Artane-Whitehall, Dublin City",0.0,Artane-Whitehall,Dublin City,53889,27.8,43.9
+2015,"South West Inner City, Dublin City",0.0,South West Inner City,Dublin City,64666,30.6,51.7
+2015,"Ennistimon, Clare",30.0,Ennistimon,Clare,41868,20.6,28.1
+2015,"Killaloe, Clare",23.0,Killaloe,Clare,43675,17.0,18.9
+2015,"Shannon, Clare",22.0,Shannon,Clare,51179,18.5,20.1
+2015,"Ennis, Clare",116.0,Ennis,Clare,47654,17.5,22.6
+2015,"Kilrush, Clare",20.0,Kilrush,Clare,42447,15.5,17.7
+2015,"Kanturk, Cork County",65.0,Kanturk,Cork County,48744,19.2,26.0
+2015,"Fermoy, Cork County",65.0,Fermoy,Cork County,52729,18.1,25.9
+2015,"Midleton, Cork County",106.0,Midleton,Cork County,52316,22.3,32.2
+2015,"Carrigaline, Cork County",36.0,Carrigaline,Cork County,55667,22.5,32.3
+2015,"Cobh, Cork County",68.0,Cobh,Cork County,58884,22.2,30.8
+2015,"Bandon-Kinsale, Cork County",139.0,Bandon-Kinsale,Cork County,52926,21.7,29.0
+2015,"Bantry-West Cork, Cork County",74.0,Bantry-West Cork,Cork County,38206,21.8,34.8
+2015,"Skibbereen-West Cork, Cork County",99.0,Skibbereen-West Cork,Cork County,44461,21.9,34.5
+2015,"Macroom, Cork County",33.0,Macroom,Cork County,55008,18.8,22.7
+2015,"Mallow, Cork County",79.0,Mallow,Cork County,48158,23.3,36.4
+2015,"Cork City North West, Cork City",38.0,Cork City North West,Cork City,54090,27.2,42.6
+2015,"Cork City North East, Cork City",42.0,Cork City North East,Cork City,57212,25.7,37.8
+2015,"Cork City South East, Cork City",14.0,Cork City South East,Cork City,60468,22.7,30.1
+2015,"Cork City South Central, Cork City",32.0,Cork City South Central,Cork City,59072,26.8,40.5
+2015,"Cork City South West, Cork City",49.0,Cork City South West,Cork City,60456,22.2,30.2
+2015,"Glenties, Donegal",20.0,Glenties,Donegal,41014,18.5,28.6
+2015,"Milford, Donegal",18.0,Milford,Donegal,38367,16.3,20.4
+2015,"Carndonagh, Donegal",23.0,Carndonagh,Donegal,33891,13.4,18.2
+2015,"Buncrana, Donegal",28.0,Buncrana,Donegal,32384,18.2,24.1
+2015,"Donegal, Donegal",41.0,Donegal,Donegal,37123,16.9,21.2
+2015,"Letterkenny, Donegal",204.0,Letterkenny,Donegal,42628,19.9,25.0
+2015,"Lifford-Stranorlar, Donegal",59.0,Lifford-Stranorlar,Donegal,36440,16.8,22.6
+2015,"Conamara North, Galway County",0.0,Conamara North,Galway County,45923,23.5,35.7
+2015,"Tuam, Galway County",0.0,Tuam,Galway County,47301,18.7,25.9
+2015,"Ballinasloe, Galway County",0.0,Ballinasloe,Galway County,47742,14.2,17.6
+2015,"Loughrea, Galway County",0.0,Loughrea,Galway County,50508,17.7,26.5
+2015,"Athenry-Oranmore, Galway County",0.0,Athenry-Oranmore,Galway County,52456,20.6,27.4
+2015,"Gort-Kinvara, Galway County",0.0,Gort-Kinvara,Galway County,53039,20.1,23.9
+2015,"Conamara South, Galway County",0.0,Conamara South,Galway County,53016,20.4,29.8
+2015,"Galway City West, Galway City",0.0,Galway City West,Galway City,62434,24.7,36.6
+2015,"Galway City Central, Galway City",0.0,Galway City Central,Galway City,56400,28.0,45.2
+2015,"Galway City East, Galway City",0.0,Galway City East,Galway City,56934,22.5,32.1
+2015,"Listowel, Kerry",0.0,Listowel,Kerry,43305,17.3,19.2
+2015,"Castleisland, Kerry",0.0,Castleisland,Kerry,44049,14.5,14.4
+2015,"Killarney, Kerry",0.0,Killarney,Kerry,46270,22.0,32.9
+2015,"Kenmare, Kerry",0.0,Kenmare,Kerry,41744,19.7,30.0
+2015,"Corca Dhuibhne, Kerry",0.0,Corca Dhuibhne,Kerry,42976,19.4,27.9
+2015,"Tralee, Kerry",0.0,Tralee,Kerry,47750,21.0,32.3
+2015,"Maynooth, Kildare",0.0,Maynooth,Kildare,61436,27.7,45.3
+2015,"Celbridge, Kildare",0.0,Celbridge,Kildare,55233,25.0,37.9
+2015,"Naas, Kildare",0.0,Naas,Kildare,56714,24.6,37.2
+2015,"Athy, Kildare",0.0,Athy,Kildare,47331,20.8,31.3
+2015,"Kildare, Kildare",0.0,Kildare,Kildare,50360,23.1,37.4
+2015,"Clane, Kildare",0.0,Clane,Kildare,53896,24.6,38.4
+2015,"Leixlip, Kildare",0.0,Leixlip,Kildare,58149,25.9,39.1
+2015,"Newbridge, Kildare",0.0,Newbridge,Kildare,53575,24.5,35.6
+2015,"Castlecomer, Kilkenny",93.0,Castlecomer,Kilkenny,49947,17.4,21.1
+2015,"Kilkenny, Kilkenny",218.0,Kilkenny,Kilkenny,54110,22.4,31.2
+2015,"Piltown, Kilkenny",74.0,Piltown,Kilkenny,46194,21.0,27.1
+2015,"Callan-Thomastown, Kilkenny",96.0,Callan-Thomastown,Kilkenny,51120,19.1,24.7
+2016,"Borris-In-Ossory-Mountmellick, Laois",0.0,Borris-In-Ossory-Mountmellick,Laois,45467,21.0,31.5
+2016,"Portlaoise, Laois",0.0,Portlaoise,Laois,49474,21.6,31.4
+2016,"Graiguecullen -Portarlington, Laois",13.0,Graiguecullen -Portarlington,Laois,51499,20.3,26.6
+2016,"Carlow, Carlow",291.0,Carlow,Carlow,47541,24.0,35.9
+2016,"Tullow, Carlow",74.0,Tullow,Carlow,46300,17.5,22.3
+2016,"Muinebeag, Carlow",52.0,Muinebeag,Carlow,46502,18.5,13.9
+2016,"Manorhamilton, Leitrim",0.0,Manorhamilton,Leitrim,40399,15.6,22.9
+2016,"Ballinamore, Leitrim",0.0,Ballinamore,Leitrim,41374,14.4,13.8
+2016,"Carrick-On-Shannon, Leitrim",0.0,Carrick-On-Shannon,Leitrim,46104,17.7,19.5
+2016,"Newcastle West, Limerick",174.0,Newcastle West,Limerick,48515,16.6,23.4
+2016,"Adare-Rathkeale, Limerick",100.0,Adare-Rathkeale,Limerick,55724,18.7,25.4
+2016,"Cappamore-Kilmallock, Limerick",187.0,Cappamore-Kilmallock,Limerick,46324,20.0,23.4
+2016,"Limerick City West, Limerick",479.0,Limerick City West,Limerick,60320,23.8,36.0
+2016,"Limerick City North, Limerick",362.0,Limerick City North,Limerick,52681,25.9,39.3
+2016,"Limerick City East, Limerick",152.0,Limerick City East,Limerick,58928,24.0,38.3
+2016,"Granard, Longford",0.0,Granard,Longford,45120,15.4,12.0
+2016,"Ballymahon, Longford",0.0,Ballymahon,Longford,49416,18.7,26.0
+2016,"Longford, Longford",0.0,Longford,Longford,47015,17.9,23.4
+2016,"Dundalk-Carlingford, Louth",294.0,Dundalk-Carlingford,Louth,44601,24.2,35.1
+2016,"Dundalk South, Louth",387.0,Dundalk South,Louth,46343,25.0,34.8
+2016,"Ardee, Louth",103.0,Ardee,Louth,48736,22.8,33.8
+2016,"Drogheda Rural, Louth",75.0,Drogheda Rural,Louth,52602,22.1,31.6
+2016,"Drogheda Urban, Louth",343.0,Drogheda Urban,Louth,49129,24.2,35.7
+2016,"Ballina, Mayo",85.0,Ballina,Mayo,44340,18.1,26.7
+2016,"Claremorris, Mayo",52.0,Claremorris,Mayo,45926,16.0,16.9
+2016,"Castlebar, Mayo",101.0,Castlebar,Mayo,47704,19.4,27.7
+2016,"Belmullet, Mayo",46.0,Belmullet,Mayo,38848,15.8,34.1
+2016,"Westport, Mayo",46.0,Westport,Mayo,44380,21.2,31.8
+2016,"Swinford, Mayo",47.0,Swinford,Mayo,40647,16.2,20.8
+2016,"Kells, Meath",72.0,Kells,Meath,46834,20.5,29.2
+2016,"Laytown-Bettystown, Meath",89.0,Laytown-Bettystown,Meath,51367,23.8,32.7
+2016,"Ashbourne, Meath",53.0,Ashbourne,Meath,55010,25.4,38.6
+2016,"Ratoath, Meath",33.0,Ratoath,Meath,60831,26.9,42.6
+2016,"Trim, Meath",54.0,Trim,Meath,52565,24.5,36.5
+2016,"Navan, Meath",162.0,Navan,Meath,51685,24.4,37.3
+2016,"Monaghan, Monaghan",119.0,Monaghan,Monaghan,41917,17.6,24.6
+2016,"Carrickmacross-Castleblayney, Monaghan",109.0,Carrickmacross-Castleblayney,Monaghan,43376,17.1,21.2
+2016,"Ballybay-Clones, Monaghan",62.0,Ballybay-Clones,Monaghan,44302,16.1,15.3
+2016,"Birr, Offaly",82.0,Birr,Offaly,45747,18.9,25.2
+2016,"Tullamore, Offaly",156.0,Tullamore,Offaly,47754,20.3,26.1
+2016,"Edenderry, Offaly",46.0,Edenderry,Offaly,46887,20.0,27.3
+2016,"Boyle, Roscommon",0.0,Boyle,Roscommon,45026,16.3,20.0
+2016,"Roscommon, Roscommon",0.0,Roscommon,Roscommon,46872,18.2,23.4
+2016,"Athlone, Roscommon",0.0,Athlone,Roscommon,49403,16.7,17.4
+2016,"Ballymote-Tobercurry, Sligo",58.0,Ballymote-Tobercurry,Sligo,42678,17.8,23.6
+2016,"Sligo-Drumcliff, Sligo",30.0,Sligo-Drumcliff,Sligo,49270,21.4,30.7
+2016,"Sligo-Strandhill, Sligo",95.0,Sligo-Strandhill,Sligo,49790,23.3,35.5
+2016,"Cavan-Belturbet, Cavan",0.0,Cavan-Belturbet,Cavan,45980,17.4,23.7
+2016,"Bailieborough-Cootehill, Cavan",0.0,Bailieborough-Cootehill,Cavan,42951,16.2,18.4
+2016,"Ballyjamesduff, Cavan",0.0,Ballyjamesduff,Cavan,42362,16.0,20.6
+2016,"Nenagh, Tipperary",157.0,Nenagh,Tipperary,42984,18.6,24.1
+2016,"Roscrea-Templemore, Tipperary",59.0,Roscrea-Templemore,Tipperary,44741,18.4,25.9
+2016,"Carrick-On-Suir, Tipperary",102.0,Carrick-On-Suir,Tipperary,41835,16.9,16.3
+2016,"Clonmel, Tipperary",178.0,Clonmel,Tipperary,49516,17.9,23.5
+2016,"Cashel-Tipperary, Tipperary",236.0,Cashel-Tipperary,Tipperary,46704,19.7,24.0
+2016,"Newport, Tipperary",30.0,Newport,Tipperary,47502,18.4,23.5
+2016,"Thurles, Tipperary",129.0,Thurles,Tipperary,46548,17.9,21.7
+2016,"Cahir, Tipperary",61.0,Cahir,Tipperary,47542,17.3,21.2
+2016,"Dungarvan, Waterford",120.0,Dungarvan,Waterford,50231,21.3,31.2
+2016,"Portlaw-Kilmacthomas, Waterford",51.0,Portlaw-Kilmacthomas,Waterford,49241,18.0,31.4
+2016,"Lismore, Waterford",58.0,Lismore,Waterford,41728,18.2,27.3
+2016,"Tramore-Waterford City West, Waterford",345.0,Tramore-Waterford City West,Waterford,45552,24.5,38.8
+2016,"Waterford City South, Waterford",229.0,Waterford City South,Waterford,48101,26.9,43.7
+2016,"Waterford City East, Waterford",132.0,Waterford City East,Waterford,49998,20.3,26.4
+2016,"Athlone, Westmeath",0.0,Athlone,Westmeath,51259,22.4,32.6
+2016,"Moate, Westmeath",0.0,Moate,Westmeath,45844,21.8,34.5
+2016,"Kinnegad, Westmeath",0.0,Kinnegad,Westmeath,46670,17.4,16.6
+2016,"Mullingar, Westmeath",0.0,Mullingar,Westmeath,51704,22.4,30.2
+2016,"Gorey, Wexford",0.0,Gorey,Wexford,44322,22.1,33.8
+2016,"Kilmuckridge, Wexford",0.0,Kilmuckridge,Wexford,42631,17.7,24.3
+2016,"New Ross, Wexford",0.0,New Ross,Wexford,43581,18.4,25.1
+2016,"Rosslare, Wexford",0.0,Rosslare,Wexford,43101,19.2,26.3
+2016,"Wexford, Wexford",0.0,Wexford,Wexford,47330,21.1,26.7
+2016,"Enniscorthy, Wexford",0.0,Enniscorthy,Wexford,44953,20.4,30.0
+2016,"Baltinglass, Wicklow",0.0,Baltinglass,Wicklow,45542,23.8,37.8
+2016,"Bray West, Wicklow",0.0,Bray West,Wicklow,59135,27.4,40.6
+2016,"Greystones, Wicklow",0.0,Greystones,Wicklow,58560,25.9,38.5
+2016,"Wicklow, Wicklow",0.0,Wicklow,Wicklow,48764,24.5,38.4
+2016,"Arklow, Wicklow",0.0,Arklow,Wicklow,43790,24.1,37.3
+2016,"Bray East, Wicklow",0.0,Bray East,Wicklow,55003,27.8,46.0
+2016,"Rush-Lusk, Fingal",23.0,Rush-Lusk,Fingal,54212,26.9,42.9
+2016,"Swords, Fingal",42.0,Swords,Fingal,59046,28.9,46.5
+2016,"Blanchardstown-Mulhuddart, Fingal",54.0,Blanchardstown-Mulhuddart,Fingal,56261,26.6,40.5
+2016,"Castleknock, Fingal",28.0,Castleknock,Fingal,67900,26.0,39.2
+2016,"Howth-Malahide, Fingal",19.0,Howth-Malahide,Fingal,63297,29.5,48.5
+2016,"Stillorgan, Dún Laoghaire-Rathdown",0.0,Stillorgan,Dún Laoghaire-Rathdown,72329,27.7,44.6
+2016,"Dundrum, Dún Laoghaire-Rathdown",12.0,Dundrum,Dún Laoghaire-Rathdown,67292,27.9,45.7
+2016,"Glencullen-Sandyford, Dún Laoghaire-Rathdown",24.0,Glencullen-Sandyford,Dún Laoghaire-Rathdown,69609,28.5,46.6
+2016,"Killiney-Shankill, Dún Laoghaire-Rathdown",30.0,Killiney-Shankill,Dún Laoghaire-Rathdown,65660,27.9,44.4
+2016,"Dún Laoghaire, Dún Laoghaire-Rathdown",33.0,Dún Laoghaire,Dún Laoghaire-Rathdown,63051,29.3,48.4
+2016,"Blackrock, Dún Laoghaire-Rathdown",0.0,Blackrock,Dún Laoghaire-Rathdown,67839,29.1,47.7
+2016,"Lucan, South Dublin",134.0,Lucan,South Dublin,60221,26.6,42.9
+2016,"Tallaght Central, South Dublin",347.0,Tallaght Central,South Dublin,49739,28.2,47.3
+2016,"Rathfarnham-Templeogue, South Dublin",32.0,Rathfarnham-Templeogue,South Dublin,63746,26.7,40.3
+2016,"Firhouse-Bohernabreena, South Dublin",105.0,Firhouse-Bohernabreena,South Dublin,59457,26.7,42.4
+2016,"Tallaght South, South Dublin",317.0,Tallaght South,South Dublin,53151,26.3,37.6
+2016,"Clondalkin, South Dublin",456.0,Clondalkin,South Dublin,54074,26.4,40.4
+2016,"Balbriggan, Fingal",36.0,Balbriggan,Fingal,52273,25.8,40.2
+2016,"Ongar, Fingal",35.0,Ongar,Fingal,54181,27.5,42.5
+2016,"Palmerstown-Fonthill, South Dublin",178.0,Palmerstown-Fonthill,South Dublin,53529,27.6,44.6
+2016,"Ballymun-Finglas, Dublin City",40.0,Ballymun-Finglas,Dublin City,50912,28.6,46.4
+2016,"Cabra-Glasnevin, Dublin City",44.0,Cabra-Glasnevin,Dublin City,62882,29.2,47.8
+2016,"Ballyfermot-Drimnagh, Dublin City",56.0,Ballyfermot-Drimnagh,Dublin City,58965,28.4,45.9
+2016,"Kimmage-Rathmines, Dublin City",25.0,Kimmage-Rathmines,Dublin City,67803,29.2,47.7
+2016,"Pembroke, Dublin City",7.0,Pembroke,Dublin City,75986,28.0,44.6
+2016,"South East Inner City, Dublin City",11.0,South East Inner City,Dublin City,75165,29.2,48.1
+2016,"North Inner City, Dublin City",99.0,North Inner City,Dublin City,61768,31.1,53.1
+2016,"Clontarf, Dublin City",22.0,Clontarf,Dublin City,64296,28.1,44.8
+2016,"Donaghmede, Dublin City",23.0,Donaghmede,Dublin City,52664,27.0,42.4
+2016,"Artane-Whitehall, Dublin City",27.0,Artane-Whitehall,Dublin City,53889,27.8,43.9
+2016,"South West Inner City, Dublin City",31.0,South West Inner City,Dublin City,64666,30.6,51.7
+2016,"Ennistimon, Clare",121.0,Ennistimon,Clare,41868,20.6,28.1
+2016,"Killaloe, Clare",96.0,Killaloe,Clare,43675,17.0,18.9
+2016,"Shannon, Clare",101.0,Shannon,Clare,51179,18.5,20.1
+2016,"Ennis, Clare",382.0,Ennis,Clare,47654,17.5,22.6
+2016,"Kilrush, Clare",135.0,Kilrush,Clare,42447,15.5,17.7
+2016,"Kanturk, Cork County",132.0,Kanturk,Cork County,48744,19.2,26.0
+2016,"Fermoy, Cork County",117.0,Fermoy,Cork County,52729,18.1,25.9
+2016,"Midleton, Cork County",230.0,Midleton,Cork County,52316,22.3,32.2
+2016,"Carrigaline, Cork County",90.0,Carrigaline,Cork County,55667,22.5,32.3
+2016,"Cobh, Cork County",135.0,Cobh,Cork County,58884,22.2,30.8
+2016,"Bandon-Kinsale, Cork County",187.0,Bandon-Kinsale,Cork County,52926,21.7,29.0
+2016,"Bantry-West Cork, Cork County",172.0,Bantry-West Cork,Cork County,38206,21.8,34.8
+2016,"Skibbereen-West Cork, Cork County",179.0,Skibbereen-West Cork,Cork County,44461,21.9,34.5
+2016,"Macroom, Cork County",107.0,Macroom,Cork County,55008,18.8,22.7
+2016,"Mallow, Cork County",183.0,Mallow,Cork County,48158,23.3,36.4
+2016,"Cork City North West, Cork City",285.0,Cork City North West,Cork City,54090,27.2,42.6
+2016,"Cork City North East, Cork City",260.0,Cork City North East,Cork City,57212,25.7,37.8
+2016,"Cork City South East, Cork City",101.0,Cork City South East,Cork City,60468,22.7,30.1
+2016,"Cork City South Central, Cork City",258.0,Cork City South Central,Cork City,59072,26.8,40.5
+2016,"Cork City South West, Cork City",133.0,Cork City South West,Cork City,60456,22.2,30.2
+2016,"Glenties, Donegal",102.0,Glenties,Donegal,41014,18.5,28.6
+2016,"Milford, Donegal",51.0,Milford,Donegal,38367,16.3,20.4
+2016,"Carndonagh, Donegal",106.0,Carndonagh,Donegal,33891,13.4,18.2
+2016,"Buncrana, Donegal",147.0,Buncrana,Donegal,32384,18.2,24.1
+2016,"Donegal, Donegal",149.0,Donegal,Donegal,37123,16.9,21.2
+2016,"Letterkenny, Donegal",501.0,Letterkenny,Donegal,42628,19.9,25.0
+2016,"Lifford-Stranorlar, Donegal",197.0,Lifford-Stranorlar,Donegal,36440,16.8,22.6
+2016,"Conamara North, Galway County",31.0,Conamara North,Galway County,45923,23.5,35.7
+2016,"Tuam, Galway County",81.0,Tuam,Galway County,47301,18.7,25.9
+2016,"Ballinasloe, Galway County",60.0,Ballinasloe,Galway County,47742,14.2,17.6
+2016,"Loughrea, Galway County",64.0,Loughrea,Galway County,50508,17.7,26.5
+2016,"Athenry-Oranmore, Galway County",47.0,Athenry-Oranmore,Galway County,52456,20.6,27.4
+2016,"Gort-Kinvara, Galway County",40.0,Gort-Kinvara,Galway County,53039,20.1,23.9
+2016,"Conamara South, Galway County",38.0,Conamara South,Galway County,53016,20.4,29.8
+2016,"Galway City West, Galway City",71.0,Galway City West,Galway City,62434,24.7,36.6
+2016,"Galway City Central, Galway City",67.0,Galway City Central,Galway City,56400,28.0,45.2
+2016,"Galway City East, Galway City",133.0,Galway City East,Galway City,56934,22.5,32.1
+2016,"Listowel, Kerry",0.0,Listowel,Kerry,43305,17.3,19.2
+2016,"Castleisland, Kerry",0.0,Castleisland,Kerry,44049,14.5,14.4
+2016,"Killarney, Kerry",0.0,Killarney,Kerry,46270,22.0,32.9
+2016,"Kenmare, Kerry",0.0,Kenmare,Kerry,41744,19.7,30.0
+2016,"Corca Dhuibhne, Kerry",0.0,Corca Dhuibhne,Kerry,42976,19.4,27.9
+2016,"Tralee, Kerry",0.0,Tralee,Kerry,47750,21.0,32.3
+2016,"Maynooth, Kildare",62.0,Maynooth,Kildare,61436,27.7,45.3
+2016,"Celbridge, Kildare",52.0,Celbridge,Kildare,55233,25.0,37.9
+2016,"Naas, Kildare",100.0,Naas,Kildare,56714,24.6,37.2
+2016,"Athy, Kildare",118.0,Athy,Kildare,47331,20.8,31.3
+2016,"Kildare, Kildare",148.0,Kildare,Kildare,50360,23.1,37.4
+2016,"Clane, Kildare",91.0,Clane,Kildare,53896,24.6,38.4
+2016,"Leixlip, Kildare",27.0,Leixlip,Kildare,58149,25.9,39.1
+2016,"Newbridge, Kildare",140.0,Newbridge,Kildare,53575,24.5,35.6
+2016,"Castlecomer, Kilkenny",125.0,Castlecomer,Kilkenny,49947,17.4,21.1
+2016,"Kilkenny, Kilkenny",341.0,Kilkenny,Kilkenny,54110,22.4,31.2
+2016,"Piltown, Kilkenny",102.0,Piltown,Kilkenny,46194,21.0,27.1
+2016,"Callan-Thomastown, Kilkenny",130.0,Callan-Thomastown,Kilkenny,51120,19.1,24.7
+2017,"Borris-In-Ossory-Mountmellick, Laois",54.0,Borris-In-Ossory-Mountmellick,Laois,45467,21.0,31.5
+2017,"Portlaoise, Laois",166.0,Portlaoise,Laois,49474,21.6,31.4
+2017,"Graiguecullen -Portarlington, Laois",81.0,Graiguecullen -Portarlington,Laois,51499,20.3,26.6
+2017,"Carlow, Carlow",394.0,Carlow,Carlow,47541,24.0,35.9
+2017,"Tullow, Carlow",96.0,Tullow,Carlow,46300,17.5,22.3
+2017,"Muinebeag, Carlow",55.0,Muinebeag,Carlow,46502,18.5,13.9
+2017,"Manorhamilton, Leitrim",32.0,Manorhamilton,Leitrim,40399,15.6,22.9
+2017,"Ballinamore, Leitrim",29.0,Ballinamore,Leitrim,41374,14.4,13.8
+2017,"Carrick-On-Shannon, Leitrim",33.0,Carrick-On-Shannon,Leitrim,46104,17.7,19.5
+2017,"Newcastle West, Limerick",212.0,Newcastle West,Limerick,48515,16.6,23.4
+2017,"Adare-Rathkeale, Limerick",122.0,Adare-Rathkeale,Limerick,55724,18.7,25.4
+2017,"Cappamore-Kilmallock, Limerick",229.0,Cappamore-Kilmallock,Limerick,46324,20.0,23.4
+2017,"Limerick City West, Limerick",625.0,Limerick City West,Limerick,60320,23.8,36.0
+2017,"Limerick City North, Limerick",452.0,Limerick City North,Limerick,52681,25.9,39.3
+2017,"Limerick City East, Limerick",217.0,Limerick City East,Limerick,58928,24.0,38.3
+2017,"Granard, Longford",13.0,Granard,Longford,45120,15.4,12.0
+2017,"Ballymahon, Longford",35.0,Ballymahon,Longford,49416,18.7,26.0
+2017,"Longford, Longford",63.0,Longford,Longford,47015,17.9,23.4
+2017,"Dundalk-Carlingford, Louth",442.0,Dundalk-Carlingford,Louth,44601,24.2,35.1
+2017,"Dundalk South, Louth",574.0,Dundalk South,Louth,46343,25.0,34.8
+2017,"Ardee, Louth",184.0,Ardee,Louth,48736,22.8,33.8
+2017,"Drogheda Rural, Louth",135.0,Drogheda Rural,Louth,52602,22.1,31.6
+2017,"Drogheda Urban, Louth",582.0,Drogheda Urban,Louth,49129,24.2,35.7
+2017,"Ballina, Mayo",202.0,Ballina,Mayo,44340,18.1,26.7
+2017,"Claremorris, Mayo",115.0,Claremorris,Mayo,45926,16.0,16.9
+2017,"Castlebar, Mayo",246.0,Castlebar,Mayo,47704,19.4,27.7
+2017,"Belmullet, Mayo",62.0,Belmullet,Mayo,38848,15.8,34.1
+2017,"Westport, Mayo",76.0,Westport,Mayo,44380,21.2,31.8
+2017,"Swinford, Mayo",77.0,Swinford,Mayo,40647,16.2,20.8
+2017,"Kells, Meath",188.0,Kells,Meath,46834,20.5,29.2
+2017,"Laytown-Bettystown, Meath",226.0,Laytown-Bettystown,Meath,51367,23.8,32.7
+2017,"Ashbourne, Meath",118.0,Ashbourne,Meath,55010,25.4,38.6
+2017,"Ratoath, Meath",100.0,Ratoath,Meath,60831,26.9,42.6
+2017,"Trim, Meath",155.0,Trim,Meath,52565,24.5,36.5
+2017,"Navan, Meath",455.0,Navan,Meath,51685,24.4,37.3
+2017,"Monaghan, Monaghan",174.0,Monaghan,Monaghan,41917,17.6,24.6
+2017,"Carrickmacross-Castleblayney, Monaghan",154.0,Carrickmacross-Castleblayney,Monaghan,43376,17.1,21.2
+2017,"Ballybay-Clones, Monaghan",84.0,Ballybay-Clones,Monaghan,44302,16.1,15.3
+2017,"Birr, Offaly",199.0,Birr,Offaly,45747,18.9,25.2
+2017,"Tullamore, Offaly",339.0,Tullamore,Offaly,47754,20.3,26.1
+2017,"Edenderry, Offaly",115.0,Edenderry,Offaly,46887,20.0,27.3
+2017,"Boyle, Roscommon",56.0,Boyle,Roscommon,45026,16.3,20.0
+2017,"Roscommon, Roscommon",80.0,Roscommon,Roscommon,46872,18.2,23.4
+2017,"Athlone, Roscommon",40.0,Athlone,Roscommon,49403,16.7,17.4
+2017,"Ballymote-Tobercurry, Sligo",145.0,Ballymote-Tobercurry,Sligo,42678,17.8,23.6
+2017,"Sligo-Drumcliff, Sligo",83.0,Sligo-Drumcliff,Sligo,49270,21.4,30.7
+2017,"Sligo-Strandhill, Sligo",226.0,Sligo-Strandhill,Sligo,49790,23.3,35.5
+2017,"Cavan-Belturbet, Cavan",73.0,Cavan-Belturbet,Cavan,45980,17.4,23.7
+2017,"Bailieborough-Cootehill, Cavan",20.0,Bailieborough-Cootehill,Cavan,42951,16.2,18.4
+2017,"Ballyjamesduff, Cavan",25.0,Ballyjamesduff,Cavan,42362,16.0,20.6
+2017,"Nenagh, Tipperary",281.0,Nenagh,Tipperary,42984,18.6,24.1
+2017,"Roscrea-Templemore, Tipperary",119.0,Roscrea-Templemore,Tipperary,44741,18.4,25.9
+2017,"Carrick-On-Suir, Tipperary",158.0,Carrick-On-Suir,Tipperary,41835,16.9,16.3
+2017,"Clonmel, Tipperary",295.0,Clonmel,Tipperary,49516,17.9,23.5
+2017,"Cashel-Tipperary, Tipperary",358.0,Cashel-Tipperary,Tipperary,46704,19.7,24.0
+2017,"Newport, Tipperary",62.0,Newport,Tipperary,47502,18.4,23.5
+2017,"Thurles, Tipperary",229.0,Thurles,Tipperary,46548,17.9,21.7
+2017,"Cahir, Tipperary",84.0,Cahir,Tipperary,47542,17.3,21.2
+2017,"Dungarvan, Waterford",159.0,Dungarvan,Waterford,50231,21.3,31.2
+2017,"Portlaw-Kilmacthomas, Waterford",86.0,Portlaw-Kilmacthomas,Waterford,49241,18.0,31.4
+2017,"Lismore, Waterford",68.0,Lismore,Waterford,41728,18.2,27.3
+2017,"Tramore-Waterford City West, Waterford",547.0,Tramore-Waterford City West,Waterford,45552,24.5,38.8
+2017,"Waterford City South, Waterford",376.0,Waterford City South,Waterford,48101,26.9,43.7
+2017,"Waterford City East, Waterford",236.0,Waterford City East,Waterford,49998,20.3,26.4
+2017,"Athlone, Westmeath",131.0,Athlone,Westmeath,51259,22.4,32.6
+2017,"Moate, Westmeath",38.0,Moate,Westmeath,45844,21.8,34.5
+2017,"Kinnegad, Westmeath",58.0,Kinnegad,Westmeath,46670,17.4,16.6
+2017,"Mullingar, Westmeath",114.0,Mullingar,Westmeath,51704,22.4,30.2
+2017,"Gorey, Wexford",81.0,Gorey,Wexford,44322,22.1,33.8
+2017,"Kilmuckridge, Wexford",23.0,Kilmuckridge,Wexford,42631,17.7,24.3
+2017,"New Ross, Wexford",106.0,New Ross,Wexford,43581,18.4,25.1
+2017,"Rosslare, Wexford",43.0,Rosslare,Wexford,43101,19.2,26.3
+2017,"Wexford, Wexford",107.0,Wexford,Wexford,47330,21.1,26.7
+2017,"Enniscorthy, Wexford",104.0,Enniscorthy,Wexford,44953,20.4,30.0
+2017,"Baltinglass, Wicklow",69.0,Baltinglass,Wicklow,45542,23.8,37.8
+2017,"Bray West, Wicklow",25.0,Bray West,Wicklow,59135,27.4,40.6
+2017,"Greystones, Wicklow",43.0,Greystones,Wicklow,58560,25.9,38.5
+2017,"Wicklow, Wicklow",80.0,Wicklow,Wicklow,48764,24.5,38.4
+2017,"Arklow, Wicklow",154.0,Arklow,Wicklow,43790,24.1,37.3
+2017,"Bray East, Wicklow",39.0,Bray East,Wicklow,55003,27.8,46.0
+2017,"Rush-Lusk, Fingal",90.0,Rush-Lusk,Fingal,54212,26.9,42.9
+2017,"Swords, Fingal",192.0,Swords,Fingal,59046,28.9,46.5
+2017,"Blanchardstown-Mulhuddart, Fingal",267.0,Blanchardstown-Mulhuddart,Fingal,56261,26.6,40.5
+2017,"Castleknock, Fingal",157.0,Castleknock,Fingal,67900,26.0,39.2
+2017,"Howth-Malahide, Fingal",113.0,Howth-Malahide,Fingal,63297,29.5,48.5
+2017,"Stillorgan, Dún Laoghaire-Rathdown",25.0,Stillorgan,Dún Laoghaire-Rathdown,72329,27.7,44.6
+2017,"Dundrum, Dún Laoghaire-Rathdown",39.0,Dundrum,Dún Laoghaire-Rathdown,67292,27.9,45.7
+2017,"Glencullen-Sandyford, Dún Laoghaire-Rathdown",87.0,Glencullen-Sandyford,Dún Laoghaire-Rathdown,69609,28.5,46.6
+2017,"Killiney-Shankill, Dún Laoghaire-Rathdown",103.0,Killiney-Shankill,Dún Laoghaire-Rathdown,65660,27.9,44.4
+2017,"Dún Laoghaire, Dún Laoghaire-Rathdown",111.0,Dún Laoghaire,Dún Laoghaire-Rathdown,63051,29.3,48.4
+2017,"Blackrock, Dún Laoghaire-Rathdown",32.0,Blackrock,Dún Laoghaire-Rathdown,67839,29.1,47.7
+2017,"Lucan, South Dublin",244.0,Lucan,South Dublin,60221,26.6,42.9
+2017,"Tallaght Central, South Dublin",638.0,Tallaght Central,South Dublin,49739,28.2,47.3
+2017,"Rathfarnham-Templeogue, South Dublin",84.0,Rathfarnham-Templeogue,South Dublin,63746,26.7,40.3
+2017,"Firhouse-Bohernabreena, South Dublin",193.0,Firhouse-Bohernabreena,South Dublin,59457,26.7,42.4
+2017,"Tallaght South, South Dublin",489.0,Tallaght South,South Dublin,53151,26.3,37.6
+2017,"Clondalkin, South Dublin",683.0,Clondalkin,South Dublin,54074,26.4,40.4
+2017,"Balbriggan, Fingal",201.0,Balbriggan,Fingal,52273,25.8,40.2
+2017,"Ongar, Fingal",171.0,Ongar,Fingal,54181,27.5,42.5
+2017,"Palmerstown-Fonthill, South Dublin",335.0,Palmerstown-Fonthill,South Dublin,53529,27.6,44.6
+2017,"Ballymun-Finglas, Dublin City",193.0,Ballymun-Finglas,Dublin City,50912,28.6,46.4
+2017,"Cabra-Glasnevin, Dublin City",249.0,Cabra-Glasnevin,Dublin City,62882,29.2,47.8
+2017,"Ballyfermot-Drimnagh, Dublin City",238.0,Ballyfermot-Drimnagh,Dublin City,58965,28.4,45.9
+2017,"Kimmage-Rathmines, Dublin City",166.0,Kimmage-Rathmines,Dublin City,67803,29.2,47.7
+2017,"Pembroke, Dublin City",48.0,Pembroke,Dublin City,75986,28.0,44.6
+2017,"South East Inner City, Dublin City",44.0,South East Inner City,Dublin City,75165,29.2,48.1
+2017,"North Inner City, Dublin City",318.0,North Inner City,Dublin City,61768,31.1,53.1
+2017,"Clontarf, Dublin City",108.0,Clontarf,Dublin City,64296,28.1,44.8
+2017,"Donaghmede, Dublin City",162.0,Donaghmede,Dublin City,52664,27.0,42.4
+2017,"Artane-Whitehall, Dublin City",153.0,Artane-Whitehall,Dublin City,53889,27.8,43.9
+2017,"South West Inner City, Dublin City",180.0,South West Inner City,Dublin City,64666,30.6,51.7
+2017,"Ennistimon, Clare",144.0,Ennistimon,Clare,41868,20.6,28.1
+2017,"Killaloe, Clare",137.0,Killaloe,Clare,43675,17.0,18.9
+2017,"Shannon, Clare",157.0,Shannon,Clare,51179,18.5,20.1
+2017,"Ennis, Clare",523.0,Ennis,Clare,47654,17.5,22.6
+2017,"Kilrush, Clare",189.0,Kilrush,Clare,42447,15.5,17.7
+2017,"Kanturk, Cork County",191.0,Kanturk,Cork County,48744,19.2,26.0
+2017,"Fermoy, Cork County",160.0,Fermoy,Cork County,52729,18.1,25.9
+2017,"Midleton, Cork County",413.0,Midleton,Cork County,52316,22.3,32.2
+2017,"Carrigaline, Cork County",165.0,Carrigaline,Cork County,55667,22.5,32.3
+2017,"Cobh, Cork County",224.0,Cobh,Cork County,58884,22.2,30.8
+2017,"Bandon-Kinsale, Cork County",256.0,Bandon-Kinsale,Cork County,52926,21.7,29.0
+2017,"Bantry-West Cork, Cork County",213.0,Bantry-West Cork,Cork County,38206,21.8,34.8
+2017,"Skibbereen-West Cork, Cork County",294.0,Skibbereen-West Cork,Cork County,44461,21.9,34.5
+2017,"Macroom, Cork County",129.0,Macroom,Cork County,55008,18.8,22.7
+2017,"Mallow, Cork County",287.0,Mallow,Cork County,48158,23.3,36.4
+2017,"Cork City North West, Cork City",425.0,Cork City North West,Cork City,54090,27.2,42.6
+2017,"Cork City North East, Cork City",430.0,Cork City North East,Cork City,57212,25.7,37.8
+2017,"Cork City South East, Cork City",194.0,Cork City South East,Cork City,60468,22.7,30.1
+2017,"Cork City South Central, Cork City",413.0,Cork City South Central,Cork City,59072,26.8,40.5
+2017,"Cork City South West, Cork City",247.0,Cork City South West,Cork City,60456,22.2,30.2
+2017,"Glenties, Donegal",121.0,Glenties,Donegal,41014,18.5,28.6
+2017,"Milford, Donegal",72.0,Milford,Donegal,38367,16.3,20.4
+2017,"Carndonagh, Donegal",150.0,Carndonagh,Donegal,33891,13.4,18.2
+2017,"Buncrana, Donegal",207.0,Buncrana,Donegal,32384,18.2,24.1
+2017,"Donegal, Donegal",171.0,Donegal,Donegal,37123,16.9,21.2
+2017,"Letterkenny, Donegal",611.0,Letterkenny,Donegal,42628,19.9,25.0
+2017,"Lifford-Stranorlar, Donegal",265.0,Lifford-Stranorlar,Donegal,36440,16.8,22.6
+2017,"Conamara North, Galway County",68.0,Conamara North,Galway County,45923,23.5,35.7
+2017,"Tuam, Galway County",165.0,Tuam,Galway County,47301,18.7,25.9
+2017,"Ballinasloe, Galway County",104.0,Ballinasloe,Galway County,47742,14.2,17.6
+2017,"Loughrea, Galway County",138.0,Loughrea,Galway County,50508,17.7,26.5
+2017,"Athenry-Oranmore, Galway County",131.0,Athenry-Oranmore,Galway County,52456,20.6,27.4
+2017,"Gort-Kinvara, Galway County",83.0,Gort-Kinvara,Galway County,53039,20.1,23.9
+2017,"Conamara South, Galway County",80.0,Conamara South,Galway County,53016,20.4,29.8
+2017,"Galway City West, Galway City",214.0,Galway City West,Galway City,62434,24.7,36.6
+2017,"Galway City Central, Galway City",189.0,Galway City Central,Galway City,56400,28.0,45.2
+2017,"Galway City East, Galway City",365.0,Galway City East,Galway City,56934,22.5,32.1
+2017,"Listowel, Kerry",65.0,Listowel,Kerry,43305,17.3,19.2
+2017,"Castleisland, Kerry",29.0,Castleisland,Kerry,44049,14.5,14.4
+2017,"Killarney, Kerry",61.0,Killarney,Kerry,46270,22.0,32.9
+2017,"Kenmare, Kerry",24.0,Kenmare,Kerry,41744,19.7,30.0
+2017,"Corca Dhuibhne, Kerry",17.0,Corca Dhuibhne,Kerry,42976,19.4,27.9
+2017,"Tralee, Kerry",194.0,Tralee,Kerry,47750,21.0,32.3
+2017,"Maynooth, Kildare",128.0,Maynooth,Kildare,61436,27.7,45.3
+2017,"Celbridge, Kildare",106.0,Celbridge,Kildare,55233,25.0,37.9
+2017,"Naas, Kildare",192.0,Naas,Kildare,56714,24.6,37.2
+2017,"Athy, Kildare",247.0,Athy,Kildare,47331,20.8,31.3
+2017,"Kildare, Kildare",254.0,Kildare,Kildare,50360,23.1,37.4
+2017,"Clane, Kildare",154.0,Clane,Kildare,53896,24.6,38.4
+2017,"Leixlip, Kildare",47.0,Leixlip,Kildare,58149,25.9,39.1
+2017,"Newbridge, Kildare",278.0,Newbridge,Kildare,53575,24.5,35.6
+2017,"Castlecomer, Kilkenny",158.0,Castlecomer,Kilkenny,49947,17.4,21.1
+2017,"Kilkenny, Kilkenny",384.0,Kilkenny,Kilkenny,54110,22.4,31.2
+2017,"Piltown, Kilkenny",141.0,Piltown,Kilkenny,46194,21.0,27.1
+2017,"Callan-Thomastown, Kilkenny",159.0,Callan-Thomastown,Kilkenny,51120,19.1,24.7
+2018,"Borris-In-Ossory-Mountmellick, Laois",132.0,Borris-In-Ossory-Mountmellick,Laois,45467,21.0,31.5
+2018,"Portlaoise, Laois",366.0,Portlaoise,Laois,49474,21.6,31.4
+2018,"Graiguecullen -Portarlington, Laois",142.0,Graiguecullen -Portarlington,Laois,51499,20.3,26.6
+2018,"Carlow, Carlow",495.0,Carlow,Carlow,47541,24.0,35.9
+2018,"Tullow, Carlow",107.0,Tullow,Carlow,46300,17.5,22.3
+2018,"Muinebeag, Carlow",64.0,Muinebeag,Carlow,46502,18.5,13.9
+2018,"Manorhamilton, Leitrim",61.0,Manorhamilton,Leitrim,40399,15.6,22.9
+2018,"Ballinamore, Leitrim",61.0,Ballinamore,Leitrim,41374,14.4,13.8
+2018,"Carrick-On-Shannon, Leitrim",84.0,Carrick-On-Shannon,Leitrim,46104,17.7,19.5
+2018,"Newcastle West, Limerick",233.0,Newcastle West,Limerick,48515,16.6,23.4
+2018,"Adare-Rathkeale, Limerick",126.0,Adare-Rathkeale,Limerick,55724,18.7,25.4
+2018,"Cappamore-Kilmallock, Limerick",255.0,Cappamore-Kilmallock,Limerick,46324,20.0,23.4
+2018,"Limerick City West, Limerick",730.0,Limerick City West,Limerick,60320,23.8,36.0
+2018,"Limerick City North, Limerick",519.0,Limerick City North,Limerick,52681,25.9,39.3
+2018,"Limerick City East, Limerick",247.0,Limerick City East,Limerick,58928,24.0,38.3
+2018,"Granard, Longford",24.0,Granard,Longford,45120,15.4,12.0
+2018,"Ballymahon, Longford",77.0,Ballymahon,Longford,49416,18.7,26.0
+2018,"Longford, Longford",166.0,Longford,Longford,47015,17.9,23.4
+2018,"Dundalk-Carlingford, Louth",608.0,Dundalk-Carlingford,Louth,44601,24.2,35.1
+2018,"Dundalk South, Louth",784.0,Dundalk South,Louth,46343,25.0,34.8
+2018,"Ardee, Louth",249.0,Ardee,Louth,48736,22.8,33.8
+2018,"Drogheda Rural, Louth",183.0,Drogheda Rural,Louth,52602,22.1,31.6
+2018,"Drogheda Urban, Louth",756.0,Drogheda Urban,Louth,49129,24.2,35.7
+2018,"Ballina, Mayo",253.0,Ballina,Mayo,44340,18.1,26.7
+2018,"Claremorris, Mayo",173.0,Claremorris,Mayo,45926,16.0,16.9
+2018,"Castlebar, Mayo",391.0,Castlebar,Mayo,47704,19.4,27.7
+2018,"Belmullet, Mayo",66.0,Belmullet,Mayo,38848,15.8,34.1
+2018,"Westport, Mayo",91.0,Westport,Mayo,44380,21.2,31.8
+2018,"Swinford, Mayo",116.0,Swinford,Mayo,40647,16.2,20.8
+2018,"Kells, Meath",274.0,Kells,Meath,46834,20.5,29.2
+2018,"Laytown-Bettystown, Meath",340.0,Laytown-Bettystown,Meath,51367,23.8,32.7
+2018,"Ashbourne, Meath",161.0,Ashbourne,Meath,55010,25.4,38.6
+2018,"Ratoath, Meath",143.0,Ratoath,Meath,60831,26.9,42.6
+2018,"Trim, Meath",225.0,Trim,Meath,52565,24.5,36.5
+2018,"Navan, Meath",678.0,Navan,Meath,51685,24.4,37.3
+2018,"Monaghan, Monaghan",222.0,Monaghan,Monaghan,41917,17.6,24.6
+2018,"Carrickmacross-Castleblayney, Monaghan",170.0,Carrickmacross-Castleblayney,Monaghan,43376,17.1,21.2
+2018,"Ballybay-Clones, Monaghan",102.0,Ballybay-Clones,Monaghan,44302,16.1,15.3
+2018,"Birr, Offaly",236.0,Birr,Offaly,45747,18.9,25.2
+2018,"Tullamore, Offaly",432.0,Tullamore,Offaly,47754,20.3,26.1
+2018,"Edenderry, Offaly",150.0,Edenderry,Offaly,46887,20.0,27.3
+2018,"Boyle, Roscommon",142.0,Boyle,Roscommon,45026,16.3,20.0
+2018,"Roscommon, Roscommon",152.0,Roscommon,Roscommon,46872,18.2,23.4
+2018,"Athlone, Roscommon",72.0,Athlone,Roscommon,49403,16.7,17.4
+2018,"Ballymote-Tobercurry, Sligo",208.0,Ballymote-Tobercurry,Sligo,42678,17.8,23.6
+2018,"Sligo-Drumcliff, Sligo",113.0,Sligo-Drumcliff,Sligo,49270,21.4,30.7
+2018,"Sligo-Strandhill, Sligo",307.0,Sligo-Strandhill,Sligo,49790,23.3,35.5
+2018,"Cavan-Belturbet, Cavan",158.0,Cavan-Belturbet,Cavan,45980,17.4,23.7
+2018,"Bailieborough-Cootehill, Cavan",67.0,Bailieborough-Cootehill,Cavan,42951,16.2,18.4
+2018,"Ballyjamesduff, Cavan",47.0,Ballyjamesduff,Cavan,42362,16.0,20.6
+2018,"Nenagh, Tipperary",290.0,Nenagh,Tipperary,42984,18.6,24.1
+2018,"Roscrea-Templemore, Tipperary",141.0,Roscrea-Templemore,Tipperary,44741,18.4,25.9
+2018,"Carrick-On-Suir, Tipperary",165.0,Carrick-On-Suir,Tipperary,41835,16.9,16.3
+2018,"Clonmel, Tipperary",331.0,Clonmel,Tipperary,49516,17.9,23.5
+2018,"Cashel-Tipperary, Tipperary",380.0,Cashel-Tipperary,Tipperary,46704,19.7,24.0
+2018,"Newport, Tipperary",65.0,Newport,Tipperary,47502,18.4,23.5
+2018,"Thurles, Tipperary",245.0,Thurles,Tipperary,46548,17.9,21.7
+2018,"Cahir, Tipperary",85.0,Cahir,Tipperary,47542,17.3,21.2
+2018,"Dungarvan, Waterford",174.0,Dungarvan,Waterford,50231,21.3,31.2
+2018,"Portlaw-Kilmacthomas, Waterford",105.0,Portlaw-Kilmacthomas,Waterford,49241,18.0,31.4
+2018,"Lismore, Waterford",82.0,Lismore,Waterford,41728,18.2,27.3
+2018,"Tramore-Waterford City West, Waterford",641.0,Tramore-Waterford City West,Waterford,45552,24.5,38.8
+2018,"Waterford City South, Waterford",432.0,Waterford City South,Waterford,48101,26.9,43.7
+2018,"Waterford City East, Waterford",266.0,Waterford City East,Waterford,49998,20.3,26.4
+2018,"Athlone, Westmeath",193.0,Athlone,Westmeath,51259,22.4,32.6
+2018,"Moate, Westmeath",84.0,Moate,Westmeath,45844,21.8,34.5
+2018,"Kinnegad, Westmeath",104.0,Kinnegad,Westmeath,46670,17.4,16.6
+2018,"Mullingar, Westmeath",222.0,Mullingar,Westmeath,51704,22.4,30.2
+2018,"Gorey, Wexford",185.0,Gorey,Wexford,44322,22.1,33.8
+2018,"Kilmuckridge, Wexford",50.0,Kilmuckridge,Wexford,42631,17.7,24.3
+2018,"New Ross, Wexford",174.0,New Ross,Wexford,43581,18.4,25.1
+2018,"Rosslare, Wexford",98.0,Rosslare,Wexford,43101,19.2,26.3
+2018,"Wexford, Wexford",242.0,Wexford,Wexford,47330,21.1,26.7
+2018,"Enniscorthy, Wexford",185.0,Enniscorthy,Wexford,44953,20.4,30.0
+2018,"Baltinglass, Wicklow",159.0,Baltinglass,Wicklow,45542,23.8,37.8
+2018,"Bray West, Wicklow",40.0,Bray West,Wicklow,59135,27.4,40.6
+2018,"Greystones, Wicklow",91.0,Greystones,Wicklow,58560,25.9,38.5
+2018,"Wicklow, Wicklow",182.0,Wicklow,Wicklow,48764,24.5,38.4
+2018,"Arklow, Wicklow",372.0,Arklow,Wicklow,43790,24.1,37.3
+2018,"Bray East, Wicklow",86.0,Bray East,Wicklow,55003,27.8,46.0
+2018,"Rush-Lusk, Fingal",180.0,Rush-Lusk,Fingal,54212,26.9,42.9
+2018,"Swords, Fingal",375.0,Swords,Fingal,59046,28.9,46.5
+2018,"Blanchardstown-Mulhuddart, Fingal",502.0,Blanchardstown-Mulhuddart,Fingal,56261,26.6,40.5
+2018,"Castleknock, Fingal",332.0,Castleknock,Fingal,67900,26.0,39.2
+2018,"Howth-Malahide, Fingal",252.0,Howth-Malahide,Fingal,63297,29.5,48.5
+2018,"Stillorgan, Dún Laoghaire-Rathdown",32.0,Stillorgan,Dún Laoghaire-Rathdown,72329,27.7,44.6
+2018,"Dundrum, Dún Laoghaire-Rathdown",57.0,Dundrum,Dún Laoghaire-Rathdown,67292,27.9,45.7
+2018,"Glencullen-Sandyford, Dún Laoghaire-Rathdown",151.0,Glencullen-Sandyford,Dún Laoghaire-Rathdown,69609,28.5,46.6
+2018,"Killiney-Shankill, Dún Laoghaire-Rathdown",125.0,Killiney-Shankill,Dún Laoghaire-Rathdown,65660,27.9,44.4
+2018,"Dún Laoghaire, Dún Laoghaire-Rathdown",165.0,Dún Laoghaire,Dún Laoghaire-Rathdown,63051,29.3,48.4
+2018,"Blackrock, Dún Laoghaire-Rathdown",50.0,Blackrock,Dún Laoghaire-Rathdown,67839,29.1,47.7
+2018,"Lucan, South Dublin",339.0,Lucan,South Dublin,60221,26.6,42.9
+2018,"Tallaght Central, South Dublin",838.0,Tallaght Central,South Dublin,49739,28.2,47.3
+2018,"Rathfarnham-Templeogue, South Dublin",127.0,Rathfarnham-Templeogue,South Dublin,63746,26.7,40.3
+2018,"Firhouse-Bohernabreena, South Dublin",258.0,Firhouse-Bohernabreena,South Dublin,59457,26.7,42.4
+2018,"Tallaght South, South Dublin",613.0,Tallaght South,South Dublin,53151,26.3,37.6
+2018,"Clondalkin, South Dublin",836.0,Clondalkin,South Dublin,54074,26.4,40.4
+2018,"Balbriggan, Fingal",418.0,Balbriggan,Fingal,52273,25.8,40.2
+2018,"Ongar, Fingal",441.0,Ongar,Fingal,54181,27.5,42.5
+2018,"Palmerstown-Fonthill, South Dublin",480.0,Palmerstown-Fonthill,South Dublin,53529,27.6,44.6
+2018,"Ballymun-Finglas, Dublin City",480.0,Ballymun-Finglas,Dublin City,50912,28.6,46.4
+2018,"Cabra-Glasnevin, Dublin City",434.0,Cabra-Glasnevin,Dublin City,62882,29.2,47.8
+2018,"Ballyfermot-Drimnagh, Dublin City",396.0,Ballyfermot-Drimnagh,Dublin City,58965,28.4,45.9
+2018,"Kimmage-Rathmines, Dublin City",291.0,Kimmage-Rathmines,Dublin City,67803,29.2,47.7
+2018,"Pembroke, Dublin City",97.0,Pembroke,Dublin City,75986,28.0,44.6
+2018,"South East Inner City, Dublin City",79.0,South East Inner City,Dublin City,75165,29.2,48.1
+2018,"North Inner City, Dublin City",546.0,North Inner City,Dublin City,61768,31.1,53.1
+2018,"Clontarf, Dublin City",196.0,Clontarf,Dublin City,64296,28.1,44.8
+2018,"Donaghmede, Dublin City",292.0,Donaghmede,Dublin City,52664,27.0,42.4
+2018,"Artane-Whitehall, Dublin City",263.0,Artane-Whitehall,Dublin City,53889,27.8,43.9
+2018,"South West Inner City, Dublin City",341.0,South West Inner City,Dublin City,64666,30.6,51.7
+2018,"Ennistimon, Clare",159.0,Ennistimon,Clare,41868,20.6,28.1
+2018,"Killaloe, Clare",158.0,Killaloe,Clare,43675,17.0,18.9
+2018,"Shannon, Clare",176.0,Shannon,Clare,51179,18.5,20.1
+2018,"Ennis, Clare",563.0,Ennis,Clare,47654,17.5,22.6
+2018,"Kilrush, Clare",213.0,Kilrush,Clare,42447,15.5,17.7
+2018,"Kanturk, Cork County",242.0,Kanturk,Cork County,48744,19.2,26.0
+2018,"Fermoy, Cork County",245.0,Fermoy,Cork County,52729,18.1,25.9
+2018,"Midleton, Cork County",524.0,Midleton,Cork County,52316,22.3,32.2
+2018,"Carrigaline, Cork County",221.0,Carrigaline,Cork County,55667,22.5,32.3
+2018,"Cobh, Cork County",289.0,Cobh,Cork County,58884,22.2,30.8
+2018,"Bandon-Kinsale, Cork County",316.0,Bandon-Kinsale,Cork County,52926,21.7,29.0
+2018,"Bantry-West Cork, Cork County",273.0,Bantry-West Cork,Cork County,38206,21.8,34.8
+2018,"Skibbereen-West Cork, Cork County",420.0,Skibbereen-West Cork,Cork County,44461,21.9,34.5
+2018,"Macroom, Cork County",169.0,Macroom,Cork County,55008,18.8,22.7
+2018,"Mallow, Cork County",391.0,Mallow,Cork County,48158,23.3,36.4
+2018,"Cork City North West, Cork City",525.0,Cork City North West,Cork City,54090,27.2,42.6
+2018,"Cork City North East, Cork City",512.0,Cork City North East,Cork City,57212,25.7,37.8
+2018,"Cork City South East, Cork City",264.0,Cork City South East,Cork City,60468,22.7,30.1
+2018,"Cork City South Central, Cork City",471.0,Cork City South Central,Cork City,59072,26.8,40.5
+2018,"Cork City South West, Cork City",298.0,Cork City South West,Cork City,60456,22.2,30.2
+2018,"Glenties, Donegal",104.0,Glenties,Donegal,41014,18.5,28.6
+2018,"Milford, Donegal",78.0,Milford,Donegal,38367,16.3,20.4
+2018,"Carndonagh, Donegal",157.0,Carndonagh,Donegal,33891,13.4,18.2
+2018,"Buncrana, Donegal",224.0,Buncrana,Donegal,32384,18.2,24.1
+2018,"Donegal, Donegal",201.0,Donegal,Donegal,37123,16.9,21.2
+2018,"Letterkenny, Donegal",653.0,Letterkenny,Donegal,42628,19.9,25.0
+2018,"Lifford-Stranorlar, Donegal",261.0,Lifford-Stranorlar,Donegal,36440,16.8,22.6
+2018,"Conamara North, Galway County",100.0,Conamara North,Galway County,45923,23.5,35.7
+2018,"Tuam, Galway County",269.0,Tuam,Galway County,47301,18.7,25.9
+2018,"Ballinasloe, Galway County",150.0,Ballinasloe,Galway County,47742,14.2,17.6
+2018,"Loughrea, Galway County",181.0,Loughrea,Galway County,50508,17.7,26.5
+2018,"Athenry-Oranmore, Galway County",198.0,Athenry-Oranmore,Galway County,52456,20.6,27.4
+2018,"Gort-Kinvara, Galway County",116.0,Gort-Kinvara,Galway County,53039,20.1,23.9
+2018,"Conamara South, Galway County",108.0,Conamara South,Galway County,53016,20.4,29.8
+2018,"Galway City West, Galway City",306.0,Galway City West,Galway City,62434,24.7,36.6
+2018,"Galway City Central, Galway City",263.0,Galway City Central,Galway City,56400,28.0,45.2
+2018,"Galway City East, Galway City",531.0,Galway City East,Galway City,56934,22.5,32.1
+2018,"Listowel, Kerry",127.0,Listowel,Kerry,43305,17.3,19.2
+2018,"Castleisland, Kerry",58.0,Castleisland,Kerry,44049,14.5,14.4
+2018,"Killarney, Kerry",138.0,Killarney,Kerry,46270,22.0,32.9
+2018,"Kenmare, Kerry",70.0,Kenmare,Kerry,41744,19.7,30.0
+2018,"Corca Dhuibhne, Kerry",45.0,Corca Dhuibhne,Kerry,42976,19.4,27.9
+2018,"Tralee, Kerry",440.0,Tralee,Kerry,47750,21.0,32.3
+2018,"Maynooth, Kildare",165.0,Maynooth,Kildare,61436,27.7,45.3
+2018,"Celbridge, Kildare",138.0,Celbridge,Kildare,55233,25.0,37.9
+2018,"Naas, Kildare",294.0,Naas,Kildare,56714,24.6,37.2
+2018,"Athy, Kildare",362.0,Athy,Kildare,47331,20.8,31.3
+2018,"Kildare, Kildare",351.0,Kildare,Kildare,50360,23.1,37.4
+2018,"Clane, Kildare",176.0,Clane,Kildare,53896,24.6,38.4
+2018,"Leixlip, Kildare",69.0,Leixlip,Kildare,58149,25.9,39.1
+2018,"Newbridge, Kildare",375.0,Newbridge,Kildare,53575,24.5,35.6
+2018,"Castlecomer, Kilkenny",156.0,Castlecomer,Kilkenny,49947,17.4,21.1
+2018,"Kilkenny, Kilkenny",419.0,Kilkenny,Kilkenny,54110,22.4,31.2
+2018,"Piltown, Kilkenny",155.0,Piltown,Kilkenny,46194,21.0,27.1
+2018,"Callan-Thomastown, Kilkenny",172.0,Callan-Thomastown,Kilkenny,51120,19.1,24.7
+2019,"Borris-In-Ossory-Mountmellick, Laois",196.0,Borris-In-Ossory-Mountmellick,Laois,45467,21.0,31.5
+2019,"Portlaoise, Laois",481.0,Portlaoise,Laois,49474,21.6,31.4
+2019,"Graiguecullen -Portarlington, Laois",183.0,Graiguecullen -Portarlington,Laois,51499,20.3,26.6
+2019,"Carlow, Carlow",512.0,Carlow,Carlow,47541,24.0,35.9
+2019,"Tullow, Carlow",118.0,Tullow,Carlow,46300,17.5,22.3
+2019,"Muinebeag, Carlow",69.0,Muinebeag,Carlow,46502,18.5,13.9
+2019,"Manorhamilton, Leitrim",78.0,Manorhamilton,Leitrim,40399,15.6,22.9
+2019,"Ballinamore, Leitrim",73.0,Ballinamore,Leitrim,41374,14.4,13.8
+2019,"Carrick-On-Shannon, Leitrim",119.0,Carrick-On-Shannon,Leitrim,46104,17.7,19.5
+2019,"Newcastle West, Limerick",226.0,Newcastle West,Limerick,48515,16.6,23.4
+2019,"Adare-Rathkeale, Limerick",130.0,Adare-Rathkeale,Limerick,55724,18.7,25.4
+2019,"Cappamore-Kilmallock, Limerick",273.0,Cappamore-Kilmallock,Limerick,46324,20.0,23.4
+2019,"Limerick City West, Limerick",783.0,Limerick City West,Limerick,60320,23.8,36.0
+2019,"Limerick City North, Limerick",546.0,Limerick City North,Limerick,52681,25.9,39.3
+2019,"Limerick City East, Limerick",268.0,Limerick City East,Limerick,58928,24.0,38.3
+2019,"Granard, Longford",31.0,Granard,Longford,45120,15.4,12.0
+2019,"Ballymahon, Longford",103.0,Ballymahon,Longford,49416,18.7,26.0
+2019,"Longford, Longford",183.0,Longford,Longford,47015,17.9,23.4
+2019,"Dundalk-Carlingford, Louth",716.0,Dundalk-Carlingford,Louth,44601,24.2,35.1
+2019,"Dundalk South, Louth",864.0,Dundalk South,Louth,46343,25.0,34.8
+2019,"Ardee, Louth",305.0,Ardee,Louth,48736,22.8,33.8
+2019,"Drogheda Rural, Louth",209.0,Drogheda Rural,Louth,52602,22.1,31.6
+2019,"Drogheda Urban, Louth",851.0,Drogheda Urban,Louth,49129,24.2,35.7
+2019,"Ballina, Mayo",277.0,Ballina,Mayo,44340,18.1,26.7
+2019,"Claremorris, Mayo",201.0,Claremorris,Mayo,45926,16.0,16.9
+2019,"Castlebar, Mayo",448.0,Castlebar,Mayo,47704,19.4,27.7
+2019,"Belmullet, Mayo",76.0,Belmullet,Mayo,38848,15.8,34.1
+2019,"Westport, Mayo",104.0,Westport,Mayo,44380,21.2,31.8
+2019,"Swinford, Mayo",141.0,Swinford,Mayo,40647,16.2,20.8
+2019,"Kells, Meath",369.0,Kells,Meath,46834,20.5,29.2
+2019,"Laytown-Bettystown, Meath",397.0,Laytown-Bettystown,Meath,51367,23.8,32.7
+2019,"Ashbourne, Meath",185.0,Ashbourne,Meath,55010,25.4,38.6
+2019,"Ratoath, Meath",174.0,Ratoath,Meath,60831,26.9,42.6
+2019,"Trim, Meath",290.0,Trim,Meath,52565,24.5,36.5
+2019,"Navan, Meath",780.0,Navan,Meath,51685,24.4,37.3
+2019,"Monaghan, Monaghan",232.0,Monaghan,Monaghan,41917,17.6,24.6
+2019,"Carrickmacross-Castleblayney, Monaghan",198.0,Carrickmacross-Castleblayney,Monaghan,43376,17.1,21.2
+2019,"Ballybay-Clones, Monaghan",111.0,Ballybay-Clones,Monaghan,44302,16.1,15.3
+2019,"Birr, Offaly",239.0,Birr,Offaly,45747,18.9,25.2
+2019,"Tullamore, Offaly",454.0,Tullamore,Offaly,47754,20.3,26.1
+2019,"Edenderry, Offaly",161.0,Edenderry,Offaly,46887,20.0,27.3
+2019,"Boyle, Roscommon",197.0,Boyle,Roscommon,45026,16.3,20.0
+2019,"Roscommon, Roscommon",176.0,Roscommon,Roscommon,46872,18.2,23.4
+2019,"Athlone, Roscommon",79.0,Athlone,Roscommon,49403,16.7,17.4
+2019,"Ballymote-Tobercurry, Sligo",250.0,Ballymote-Tobercurry,Sligo,42678,17.8,23.6
+2019,"Sligo-Drumcliff, Sligo",134.0,Sligo-Drumcliff,Sligo,49270,21.4,30.7
+2019,"Sligo-Strandhill, Sligo",357.0,Sligo-Strandhill,Sligo,49790,23.3,35.5
+2019,"Cavan-Belturbet, Cavan",200.0,Cavan-Belturbet,Cavan,45980,17.4,23.7
+2019,"Bailieborough-Cootehill, Cavan",87.0,Bailieborough-Cootehill,Cavan,42951,16.2,18.4
+2019,"Ballyjamesduff, Cavan",62.0,Ballyjamesduff,Cavan,42362,16.0,20.6
+2019,"Nenagh, Tipperary",311.0,Nenagh,Tipperary,42984,18.6,24.1
+2019,"Roscrea-Templemore, Tipperary",162.0,Roscrea-Templemore,Tipperary,44741,18.4,25.9
+2019,"Carrick-On-Suir, Tipperary",174.0,Carrick-On-Suir,Tipperary,41835,16.9,16.3
+2019,"Clonmel, Tipperary",323.0,Clonmel,Tipperary,49516,17.9,23.5
+2019,"Cashel-Tipperary, Tipperary",357.0,Cashel-Tipperary,Tipperary,46704,19.7,24.0
+2019,"Newport, Tipperary",78.0,Newport,Tipperary,47502,18.4,23.5
+2019,"Thurles, Tipperary",241.0,Thurles,Tipperary,46548,17.9,21.7
+2019,"Cahir, Tipperary",83.0,Cahir,Tipperary,47542,17.3,21.2
+2019,"Dungarvan, Waterford",154.0,Dungarvan,Waterford,50231,21.3,31.2
+2019,"Portlaw-Kilmacthomas, Waterford",109.0,Portlaw-Kilmacthomas,Waterford,49241,18.0,31.4
+2019,"Lismore, Waterford",87.0,Lismore,Waterford,41728,18.2,27.3
+2019,"Tramore-Waterford City West, Waterford",694.0,Tramore-Waterford City West,Waterford,45552,24.5,38.8
+2019,"Waterford City South, Waterford",442.0,Waterford City South,Waterford,48101,26.9,43.7
+2019,"Waterford City East, Waterford",298.0,Waterford City East,Waterford,49998,20.3,26.4
+2019,"Athlone, Westmeath",253.0,Athlone,Westmeath,51259,22.4,32.6
+2019,"Moate, Westmeath",103.0,Moate,Westmeath,45844,21.8,34.5
+2019,"Kinnegad, Westmeath",163.0,Kinnegad,Westmeath,46670,17.4,16.6
+2019,"Mullingar, Westmeath",310.0,Mullingar,Westmeath,51704,22.4,30.2
+2019,"Gorey, Wexford",267.0,Gorey,Wexford,44322,22.1,33.8
+2019,"Kilmuckridge, Wexford",77.0,Kilmuckridge,Wexford,42631,17.7,24.3
+2019,"New Ross, Wexford",232.0,New Ross,Wexford,43581,18.4,25.1
+2019,"Rosslare, Wexford",141.0,Rosslare,Wexford,43101,19.2,26.3
+2019,"Wexford, Wexford",322.0,Wexford,Wexford,47330,21.1,26.7
+2019,"Enniscorthy, Wexford",260.0,Enniscorthy,Wexford,44953,20.4,30.0
+2019,"Baltinglass, Wicklow",228.0,Baltinglass,Wicklow,45542,23.8,37.8
+2019,"Bray West, Wicklow",54.0,Bray West,Wicklow,59135,27.4,40.6
+2019,"Greystones, Wicklow",143.0,Greystones,Wicklow,58560,25.9,38.5
+2019,"Wicklow, Wicklow",275.0,Wicklow,Wicklow,48764,24.5,38.4
+2019,"Arklow, Wicklow",596.0,Arklow,Wicklow,43790,24.1,37.3
+2019,"Bray East, Wicklow",165.0,Bray East,Wicklow,55003,27.8,46.0
+2019,"Rush-Lusk, Fingal",250.0,Rush-Lusk,Fingal,54212,26.9,42.9
+2019,"Swords, Fingal",531.0,Swords,Fingal,59046,28.9,46.5
+2019,"Blanchardstown-Mulhuddart, Fingal",753.0,Blanchardstown-Mulhuddart,Fingal,56261,26.6,40.5
+2019,"Castleknock, Fingal",475.0,Castleknock,Fingal,67900,26.0,39.2
+2019,"Howth-Malahide, Fingal",356.0,Howth-Malahide,Fingal,63297,29.5,48.5
+2019,"Stillorgan, Dún Laoghaire-Rathdown",38.0,Stillorgan,Dún Laoghaire-Rathdown,72329,27.7,44.6
+2019,"Dundrum, Dún Laoghaire-Rathdown",91.0,Dundrum,Dún Laoghaire-Rathdown,67292,27.9,45.7
+2019,"Glencullen-Sandyford, Dún Laoghaire-Rathdown",210.0,Glencullen-Sandyford,Dún Laoghaire-Rathdown,69609,28.5,46.6
+2019,"Killiney-Shankill, Dún Laoghaire-Rathdown",194.0,Killiney-Shankill,Dún Laoghaire-Rathdown,65660,27.9,44.4
+2019,"Dún Laoghaire, Dún Laoghaire-Rathdown",223.0,Dún Laoghaire,Dún Laoghaire-Rathdown,63051,29.3,48.4
+2019,"Blackrock, Dún Laoghaire-Rathdown",69.0,Blackrock,Dún Laoghaire-Rathdown,67839,29.1,47.7
+2019,"Lucan, South Dublin",412.0,Lucan,South Dublin,60221,26.6,42.9
+2019,"Tallaght Central, South Dublin",973.0,Tallaght Central,South Dublin,49739,28.2,47.3
+2019,"Rathfarnham-Templeogue, South Dublin",160.0,Rathfarnham-Templeogue,South Dublin,63746,26.7,40.3
+2019,"Firhouse-Bohernabreena, South Dublin",311.0,Firhouse-Bohernabreena,South Dublin,59457,26.7,42.4
+2019,"Tallaght South, South Dublin",702.0,Tallaght South,South Dublin,53151,26.3,37.6
+2019,"Clondalkin, South Dublin",960.0,Clondalkin,South Dublin,54074,26.4,40.4
+2019,"Balbriggan, Fingal",594.0,Balbriggan,Fingal,52273,25.8,40.2
+2019,"Ongar, Fingal",602.0,Ongar,Fingal,54181,27.5,42.5
+2019,"Palmerstown-Fonthill, South Dublin",542.0,Palmerstown-Fonthill,South Dublin,53529,27.6,44.6
+2019,"Ballymun-Finglas, Dublin City",753.0,Ballymun-Finglas,Dublin City,50912,28.6,46.4
+2019,"Cabra-Glasnevin, Dublin City",591.0,Cabra-Glasnevin,Dublin City,62882,29.2,47.8
+2019,"Ballyfermot-Drimnagh, Dublin City",541.0,Ballyfermot-Drimnagh,Dublin City,58965,28.4,45.9
+2019,"Kimmage-Rathmines, Dublin City",438.0,Kimmage-Rathmines,Dublin City,67803,29.2,47.7
+2019,"Pembroke, Dublin City",135.0,Pembroke,Dublin City,75986,28.0,44.6
+2019,"South East Inner City, Dublin City",113.0,South East Inner City,Dublin City,75165,29.2,48.1
+2019,"North Inner City, Dublin City",738.0,North Inner City,Dublin City,61768,31.1,53.1
+2019,"Clontarf, Dublin City",291.0,Clontarf,Dublin City,64296,28.1,44.8
+2019,"Donaghmede, Dublin City",387.0,Donaghmede,Dublin City,52664,27.0,42.4
+2019,"Artane-Whitehall, Dublin City",481.0,Artane-Whitehall,Dublin City,53889,27.8,43.9
+2019,"South West Inner City, Dublin City",532.0,South West Inner City,Dublin City,64666,30.6,51.7
+2019,"Ennistimon, Clare",158.0,Ennistimon,Clare,41868,20.6,28.1
+2019,"Killaloe, Clare",161.0,Killaloe,Clare,43675,17.0,18.9
+2019,"Shannon, Clare",184.0,Shannon,Clare,51179,18.5,20.1
+2019,"Ennis, Clare",582.0,Ennis,Clare,47654,17.5,22.6
+2019,"Kilrush, Clare",221.0,Kilrush,Clare,42447,15.5,17.7
+2019,"Kanturk, Cork County",279.0,Kanturk,Cork County,48744,19.2,26.0
+2019,"Fermoy, Cork County",335.0,Fermoy,Cork County,52729,18.1,25.9
+2019,"Midleton, Cork County",605.0,Midleton,Cork County,52316,22.3,32.2
+2019,"Carrigaline, Cork County",258.0,Carrigaline,Cork County,55667,22.5,32.3
+2019,"Cobh, Cork County",338.0,Cobh,Cork County,58884,22.2,30.8
+2019,"Bandon-Kinsale, Cork County",353.0,Bandon-Kinsale,Cork County,52926,21.7,29.0
+2019,"Bantry-West Cork, Cork County",306.0,Bantry-West Cork,Cork County,38206,21.8,34.8
+2019,"Skibbereen-West Cork, Cork County",480.0,Skibbereen-West Cork,Cork County,44461,21.9,34.5
+2019,"Macroom, Cork County",204.0,Macroom,Cork County,55008,18.8,22.7
+2019,"Mallow, Cork County",468.0,Mallow,Cork County,48158,23.3,36.4
+2019,"Cork City North West, Cork City",587.0,Cork City North West,Cork City,54090,27.2,42.6
+2019,"Cork City North East, Cork City",578.0,Cork City North East,Cork City,57212,25.7,37.8
+2019,"Cork City South East, Cork City",310.0,Cork City South East,Cork City,60468,22.7,30.1
+2019,"Cork City South Central, Cork City",507.0,Cork City South Central,Cork City,59072,26.8,40.5
+2019,"Cork City South West, Cork City",371.0,Cork City South West,Cork City,60456,22.2,30.2
+2019,"Glenties, Donegal",115.0,Glenties,Donegal,41014,18.5,28.6
+2019,"Milford, Donegal",96.0,Milford,Donegal,38367,16.3,20.4
+2019,"Carndonagh, Donegal",161.0,Carndonagh,Donegal,33891,13.4,18.2
+2019,"Buncrana, Donegal",233.0,Buncrana,Donegal,32384,18.2,24.1
+2019,"Donegal, Donegal",226.0,Donegal,Donegal,37123,16.9,21.2
+2019,"Letterkenny, Donegal",642.0,Letterkenny,Donegal,42628,19.9,25.0
+2019,"Lifford-Stranorlar, Donegal",286.0,Lifford-Stranorlar,Donegal,36440,16.8,22.6
+2019,"Conamara North, Galway County",135.0,Conamara North,Galway County,45923,23.5,35.7
+2019,"Tuam, Galway County",354.0,Tuam,Galway County,47301,18.7,25.9
+2019,"Ballinasloe, Galway County",193.0,Ballinasloe,Galway County,47742,14.2,17.6
+2019,"Loughrea, Galway County",230.0,Loughrea,Galway County,50508,17.7,26.5
+2019,"Athenry-Oranmore, Galway County",244.0,Athenry-Oranmore,Galway County,52456,20.6,27.4
+2019,"Gort-Kinvara, Galway County",163.0,Gort-Kinvara,Galway County,53039,20.1,23.9
+2019,"Conamara South, Galway County",138.0,Conamara South,Galway County,53016,20.4,29.8
+2019,"Galway City West, Galway City",356.0,Galway City West,Galway City,62434,24.7,36.6
+2019,"Galway City Central, Galway City",314.0,Galway City Central,Galway City,56400,28.0,45.2
+2019,"Galway City East, Galway City",656.0,Galway City East,Galway City,56934,22.5,32.1
+2019,"Listowel, Kerry",157.0,Listowel,Kerry,43305,17.3,19.2
+2019,"Castleisland, Kerry",71.0,Castleisland,Kerry,44049,14.5,14.4
+2019,"Killarney, Kerry",182.0,Killarney,Kerry,46270,22.0,32.9
+2019,"Kenmare, Kerry",104.0,Kenmare,Kerry,41744,19.7,30.0
+2019,"Corca Dhuibhne, Kerry",71.0,Corca Dhuibhne,Kerry,42976,19.4,27.9
+2019,"Tralee, Kerry",627.0,Tralee,Kerry,47750,21.0,32.3
+2019,"Maynooth, Kildare",192.0,Maynooth,Kildare,61436,27.7,45.3
+2019,"Celbridge, Kildare",170.0,Celbridge,Kildare,55233,25.0,37.9
+2019,"Naas, Kildare",363.0,Naas,Kildare,56714,24.6,37.2
+2019,"Athy, Kildare",447.0,Athy,Kildare,47331,20.8,31.3
+2019,"Kildare, Kildare",377.0,Kildare,Kildare,50360,23.1,37.4
+2019,"Clane, Kildare",211.0,Clane,Kildare,53896,24.6,38.4
+2019,"Leixlip, Kildare",76.0,Leixlip,Kildare,58149,25.9,39.1
+2019,"Newbridge, Kildare",424.0,Newbridge,Kildare,53575,24.5,35.6
+2019,"Castlecomer, Kilkenny",152.0,Castlecomer,Kilkenny,49947,17.4,21.1
+2019,"Kilkenny, Kilkenny",394.0,Kilkenny,Kilkenny,54110,22.4,31.2
+2019,"Piltown, Kilkenny",162.0,Piltown,Kilkenny,46194,21.0,27.1
+2019,"Callan-Thomastown, Kilkenny",182.0,Callan-Thomastown,Kilkenny,51120,19.1,24.7
+2020,"Borris-In-Ossory-Mountmellick, Laois",229.0,Borris-In-Ossory-Mountmellick,Laois,45467,21.0,31.5
+2020,"Portlaoise, Laois",510.0,Portlaoise,Laois,49474,21.6,31.4
+2020,"Graiguecullen -Portarlington, Laois",218.0,Graiguecullen -Portarlington,Laois,51499,20.3,26.6
+2020,"Carlow, Carlow",506.0,Carlow,Carlow,47541,24.0,35.9
+2020,"Tullow, Carlow",131.0,Tullow,Carlow,46300,17.5,22.3
+2020,"Muinebeag, Carlow",62.0,Muinebeag,Carlow,46502,18.5,13.9
+2020,"Manorhamilton, Leitrim",94.0,Manorhamilton,Leitrim,40399,15.6,22.9
+2020,"Ballinamore, Leitrim",93.0,Ballinamore,Leitrim,41374,14.4,13.8
+2020,"Carrick-On-Shannon, Leitrim",126.0,Carrick-On-Shannon,Leitrim,46104,17.7,19.5
+2020,"Newcastle West, Limerick",241.0,Newcastle West,Limerick,48515,16.6,23.4
+2020,"Adare-Rathkeale, Limerick",129.0,Adare-Rathkeale,Limerick,55724,18.7,25.4
+2020,"Cappamore-Kilmallock, Limerick",290.0,Cappamore-Kilmallock,Limerick,46324,20.0,23.4
+2020,"Limerick City West, Limerick",832.0,Limerick City West,Limerick,60320,23.8,36.0
+2020,"Limerick City North, Limerick",568.0,Limerick City North,Limerick,52681,25.9,39.3
+2020,"Limerick City East, Limerick",285.0,Limerick City East,Limerick,58928,24.0,38.3
+2020,"Granard, Longford",38.0,Granard,Longford,45120,15.4,12.0
+2020,"Ballymahon, Longford",124.0,Ballymahon,Longford,49416,18.7,26.0
+2020,"Longford, Longford",212.0,Longford,Longford,47015,17.9,23.4
+2020,"Dundalk-Carlingford, Louth",778.0,Dundalk-Carlingford,Louth,44601,24.2,35.1
+2020,"Dundalk South, Louth",952.0,Dundalk South,Louth,46343,25.0,34.8
+2020,"Ardee, Louth",351.0,Ardee,Louth,48736,22.8,33.8
+2020,"Drogheda Rural, Louth",227.0,Drogheda Rural,Louth,52602,22.1,31.6
+2020,"Drogheda Urban, Louth",917.0,Drogheda Urban,Louth,49129,24.2,35.7
+2020,"Ballina, Mayo",305.0,Ballina,Mayo,44340,18.1,26.7
+2020,"Claremorris, Mayo",224.0,Claremorris,Mayo,45926,16.0,16.9
+2020,"Castlebar, Mayo",440.0,Castlebar,Mayo,47704,19.4,27.7
+2020,"Belmullet, Mayo",86.0,Belmullet,Mayo,38848,15.8,34.1
+2020,"Westport, Mayo",115.0,Westport,Mayo,44380,21.2,31.8
+2020,"Swinford, Mayo",153.0,Swinford,Mayo,40647,16.2,20.8
+2020,"Kells, Meath",412.0,Kells,Meath,46834,20.5,29.2
+2020,"Laytown-Bettystown, Meath",414.0,Laytown-Bettystown,Meath,51367,23.8,32.7
+2020,"Ashbourne, Meath",230.0,Ashbourne,Meath,55010,25.4,38.6
+2020,"Ratoath, Meath",203.0,Ratoath,Meath,60831,26.9,42.6
+2020,"Trim, Meath",314.0,Trim,Meath,52565,24.5,36.5
+2020,"Navan, Meath",848.0,Navan,Meath,51685,24.4,37.3
+2020,"Monaghan, Monaghan",276.0,Monaghan,Monaghan,41917,17.6,24.6
+2020,"Carrickmacross-Castleblayney, Monaghan",190.0,Carrickmacross-Castleblayney,Monaghan,43376,17.1,21.2
+2020,"Ballybay-Clones, Monaghan",122.0,Ballybay-Clones,Monaghan,44302,16.1,15.3
+2020,"Birr, Offaly",240.0,Birr,Offaly,45747,18.9,25.2
+2020,"Tullamore, Offaly",457.0,Tullamore,Offaly,47754,20.3,26.1
+2020,"Edenderry, Offaly",147.0,Edenderry,Offaly,46887,20.0,27.3
+2020,"Boyle, Roscommon",239.0,Boyle,Roscommon,45026,16.3,20.0
+2020,"Roscommon, Roscommon",190.0,Roscommon,Roscommon,46872,18.2,23.4
+2020,"Athlone, Roscommon",86.0,Athlone,Roscommon,49403,16.7,17.4
+2020,"Ballymote-Tobercurry, Sligo",282.0,Ballymote-Tobercurry,Sligo,42678,17.8,23.6
+2020,"Sligo-Drumcliff, Sligo",148.0,Sligo-Drumcliff,Sligo,49270,21.4,30.7
+2020,"Sligo-Strandhill, Sligo",386.0,Sligo-Strandhill,Sligo,49790,23.3,35.5
+2020,"Cavan-Belturbet, Cavan",255.0,Cavan-Belturbet,Cavan,45980,17.4,23.7
+2020,"Bailieborough-Cootehill, Cavan",102.0,Bailieborough-Cootehill,Cavan,42951,16.2,18.4
+2020,"Ballyjamesduff, Cavan",87.0,Ballyjamesduff,Cavan,42362,16.0,20.6
+2020,"Nenagh, Tipperary",311.0,Nenagh,Tipperary,42984,18.6,24.1
+2020,"Roscrea-Templemore, Tipperary",166.0,Roscrea-Templemore,Tipperary,44741,18.4,25.9
+2020,"Carrick-On-Suir, Tipperary",178.0,Carrick-On-Suir,Tipperary,41835,16.9,16.3
+2020,"Clonmel, Tipperary",336.0,Clonmel,Tipperary,49516,17.9,23.5
+2020,"Cashel-Tipperary, Tipperary",376.0,Cashel-Tipperary,Tipperary,46704,19.7,24.0
+2020,"Newport, Tipperary",88.0,Newport,Tipperary,47502,18.4,23.5
+2020,"Thurles, Tipperary",257.0,Thurles,Tipperary,46548,17.9,21.7
+2020,"Cahir, Tipperary",87.0,Cahir,Tipperary,47542,17.3,21.2
+2020,"Dungarvan, Waterford",160.0,Dungarvan,Waterford,50231,21.3,31.2
+2020,"Portlaw-Kilmacthomas, Waterford",123.0,Portlaw-Kilmacthomas,Waterford,49241,18.0,31.4
+2020,"Lismore, Waterford",95.0,Lismore,Waterford,41728,18.2,27.3
+2020,"Tramore-Waterford City West, Waterford",761.0,Tramore-Waterford City West,Waterford,45552,24.5,38.8
+2020,"Waterford City South, Waterford",493.0,Waterford City South,Waterford,48101,26.9,43.7
+2020,"Waterford City East, Waterford",325.0,Waterford City East,Waterford,49998,20.3,26.4
+2020,"Athlone, Westmeath",292.0,Athlone,Westmeath,51259,22.4,32.6
+2020,"Moate, Westmeath",138.0,Moate,Westmeath,45844,21.8,34.5
+2020,"Kinnegad, Westmeath",175.0,Kinnegad,Westmeath,46670,17.4,16.6
+2020,"Mullingar, Westmeath",353.0,Mullingar,Westmeath,51704,22.4,30.2
+2020,"Gorey, Wexford",298.0,Gorey,Wexford,44322,22.1,33.8
+2020,"Kilmuckridge, Wexford",85.0,Kilmuckridge,Wexford,42631,17.7,24.3
+2020,"New Ross, Wexford",292.0,New Ross,Wexford,43581,18.4,25.1
+2020,"Rosslare, Wexford",173.0,Rosslare,Wexford,43101,19.2,26.3
+2020,"Wexford, Wexford",397.0,Wexford,Wexford,47330,21.1,26.7
+2020,"Enniscorthy, Wexford",292.0,Enniscorthy,Wexford,44953,20.4,30.0
+2020,"Baltinglass, Wicklow",281.0,Baltinglass,Wicklow,45542,23.8,37.8
+2020,"Bray West, Wicklow",65.0,Bray West,Wicklow,59135,27.4,40.6
+2020,"Greystones, Wicklow",165.0,Greystones,Wicklow,58560,25.9,38.5
+2020,"Wicklow, Wicklow",340.0,Wicklow,Wicklow,48764,24.5,38.4
+2020,"Arklow, Wicklow",673.0,Arklow,Wicklow,43790,24.1,37.3
+2020,"Bray East, Wicklow",184.0,Bray East,Wicklow,55003,27.8,46.0
+2020,"Rush-Lusk, Fingal",301.0,Rush-Lusk,Fingal,54212,26.9,42.9
+2020,"Swords, Fingal",678.0,Swords,Fingal,59046,28.9,46.5
+2020,"Blanchardstown-Mulhuddart, Fingal",886.0,Blanchardstown-Mulhuddart,Fingal,56261,26.6,40.5
+2020,"Castleknock, Fingal",605.0,Castleknock,Fingal,67900,26.0,39.2
+2020,"Howth-Malahide, Fingal",461.0,Howth-Malahide,Fingal,63297,29.5,48.5
+2020,"Stillorgan, Dún Laoghaire-Rathdown",54.0,Stillorgan,Dún Laoghaire-Rathdown,72329,27.7,44.6
+2020,"Dundrum, Dún Laoghaire-Rathdown",120.0,Dundrum,Dún Laoghaire-Rathdown,67292,27.9,45.7
+2020,"Glencullen-Sandyford, Dún Laoghaire-Rathdown",282.0,Glencullen-Sandyford,Dún Laoghaire-Rathdown,69609,28.5,46.6
+2020,"Killiney-Shankill, Dún Laoghaire-Rathdown",237.0,Killiney-Shankill,Dún Laoghaire-Rathdown,65660,27.9,44.4
+2020,"Dún Laoghaire, Dún Laoghaire-Rathdown",272.0,Dún Laoghaire,Dún Laoghaire-Rathdown,63051,29.3,48.4
+2020,"Blackrock, Dún Laoghaire-Rathdown",86.0,Blackrock,Dún Laoghaire-Rathdown,67839,29.1,47.7
+2020,"Lucan, South Dublin",504.0,Lucan,South Dublin,60221,26.6,42.9
+2020,"Tallaght Central, South Dublin",1107.0,Tallaght Central,South Dublin,49739,28.2,47.3
+2020,"Rathfarnham-Templeogue, South Dublin",193.0,Rathfarnham-Templeogue,South Dublin,63746,26.7,40.3
+2020,"Firhouse-Bohernabreena, South Dublin",357.0,Firhouse-Bohernabreena,South Dublin,59457,26.7,42.4
+2020,"Tallaght South, South Dublin",779.0,Tallaght South,South Dublin,53151,26.3,37.6
+2020,"Clondalkin, South Dublin",1056.0,Clondalkin,South Dublin,54074,26.4,40.4
+2020,"Balbriggan, Fingal",718.0,Balbriggan,Fingal,52273,25.8,40.2
+2020,"Ongar, Fingal",720.0,Ongar,Fingal,54181,27.5,42.5
+2020,"Palmerstown-Fonthill, South Dublin",613.0,Palmerstown-Fonthill,South Dublin,53529,27.6,44.6
+2020,"Ballymun-Finglas, Dublin City",923.0,Ballymun-Finglas,Dublin City,50912,28.6,46.4
+2020,"Cabra-Glasnevin, Dublin City",838.0,Cabra-Glasnevin,Dublin City,62882,29.2,47.8
+2020,"Ballyfermot-Drimnagh, Dublin City",658.0,Ballyfermot-Drimnagh,Dublin City,58965,28.4,45.9
+2020,"Kimmage-Rathmines, Dublin City",633.0,Kimmage-Rathmines,Dublin City,67803,29.2,47.7
+2020,"Pembroke, Dublin City",215.0,Pembroke,Dublin City,75986,28.0,44.6
+2020,"South East Inner City, Dublin City",222.0,South East Inner City,Dublin City,75165,29.2,48.1
+2020,"North Inner City, Dublin City",1160.0,North Inner City,Dublin City,61768,31.1,53.1
+2020,"Clontarf, Dublin City",441.0,Clontarf,Dublin City,64296,28.1,44.8
+2020,"Donaghmede, Dublin City",526.0,Donaghmede,Dublin City,52664,27.0,42.4
+2020,"Artane-Whitehall, Dublin City",556.0,Artane-Whitehall,Dublin City,53889,27.8,43.9
+2020,"South West Inner City, Dublin City",790.0,South West Inner City,Dublin City,64666,30.6,51.7
+2020,"Ennistimon, Clare",166.0,Ennistimon,Clare,41868,20.6,28.1
+2020,"Killaloe, Clare",163.0,Killaloe,Clare,43675,17.0,18.9
+2020,"Shannon, Clare",186.0,Shannon,Clare,51179,18.5,20.1
+2020,"Ennis, Clare",601.0,Ennis,Clare,47654,17.5,22.6
+2020,"Kilrush, Clare",227.0,Kilrush,Clare,42447,15.5,17.7
+2020,"Kanturk, Cork County",328.0,Kanturk,Cork County,48744,19.2,26.0
+2020,"Fermoy, Cork County",412.0,Fermoy,Cork County,52729,18.1,25.9
+2020,"Midleton, Cork County",662.0,Midleton,Cork County,52316,22.3,32.2
+2020,"Carrigaline, Cork County",257.0,Carrigaline,Cork County,55667,22.5,32.3
+2020,"Cobh, Cork County",382.0,Cobh,Cork County,58884,22.2,30.8
+2020,"Bandon-Kinsale, Cork County",370.0,Bandon-Kinsale,Cork County,52926,21.7,29.0
+2020,"Bantry-West Cork, Cork County",345.0,Bantry-West Cork,Cork County,38206,21.8,34.8
+2020,"Skibbereen-West Cork, Cork County",514.0,Skibbereen-West Cork,Cork County,44461,21.9,34.5
+2020,"Macroom, Cork County",224.0,Macroom,Cork County,55008,18.8,22.7
+2020,"Mallow, Cork County",520.0,Mallow,Cork County,48158,23.3,36.4
+2020,"Cork City North West, Cork City",626.0,Cork City North West,Cork City,54090,27.2,42.6
+2020,"Cork City North East, Cork City",645.0,Cork City North East,Cork City,57212,25.7,37.8
+2020,"Cork City South East, Cork City",348.0,Cork City South East,Cork City,60468,22.7,30.1
+2020,"Cork City South Central, Cork City",552.0,Cork City South Central,Cork City,59072,26.8,40.5
+2020,"Cork City South West, Cork City",414.0,Cork City South West,Cork City,60456,22.2,30.2
+2020,"Glenties, Donegal",113.0,Glenties,Donegal,41014,18.5,28.6
+2020,"Milford, Donegal",103.0,Milford,Donegal,38367,16.3,20.4
+2020,"Carndonagh, Donegal",188.0,Carndonagh,Donegal,33891,13.4,18.2
+2020,"Buncrana, Donegal",233.0,Buncrana,Donegal,32384,18.2,24.1
+2020,"Donegal, Donegal",231.0,Donegal,Donegal,37123,16.9,21.2
+2020,"Letterkenny, Donegal",644.0,Letterkenny,Donegal,42628,19.9,25.0
+2020,"Lifford-Stranorlar, Donegal",284.0,Lifford-Stranorlar,Donegal,36440,16.8,22.6
+2020,"Conamara North, Galway County",157.0,Conamara North,Galway County,45923,23.5,35.7
+2020,"Tuam, Galway County",435.0,Tuam,Galway County,47301,18.7,25.9
+2020,"Ballinasloe, Galway County",254.0,Ballinasloe,Galway County,47742,14.2,17.6
+2020,"Loughrea, Galway County",264.0,Loughrea,Galway County,50508,17.7,26.5
+2020,"Athenry-Oranmore, Galway County",285.0,Athenry-Oranmore,Galway County,52456,20.6,27.4
+2020,"Gort-Kinvara, Galway County",189.0,Gort-Kinvara,Galway County,53039,20.1,23.9
+2020,"Conamara South, Galway County",174.0,Conamara South,Galway County,53016,20.4,29.8
+2020,"Galway City West, Galway City",382.0,Galway City West,Galway City,62434,24.7,36.6
+2020,"Galway City Central, Galway City",364.0,Galway City Central,Galway City,56400,28.0,45.2
+2020,"Galway City East, Galway City",712.0,Galway City East,Galway City,56934,22.5,32.1
+2020,"Listowel, Kerry",203.0,Listowel,Kerry,43305,17.3,19.2
+2020,"Castleisland, Kerry",98.0,Castleisland,Kerry,44049,14.5,14.4
+2020,"Killarney, Kerry",242.0,Killarney,Kerry,46270,22.0,32.9
+2020,"Kenmare, Kerry",147.0,Kenmare,Kerry,41744,19.7,30.0
+2020,"Corca Dhuibhne, Kerry",92.0,Corca Dhuibhne,Kerry,42976,19.4,27.9
+2020,"Tralee, Kerry",803.0,Tralee,Kerry,47750,21.0,32.3
+2020,"Maynooth, Kildare",230.0,Maynooth,Kildare,61436,27.7,45.3
+2020,"Celbridge, Kildare",202.0,Celbridge,Kildare,55233,25.0,37.9
+2020,"Naas, Kildare",371.0,Naas,Kildare,56714,24.6,37.2
+2020,"Athy, Kildare",510.0,Athy,Kildare,47331,20.8,31.3
+2020,"Kildare, Kildare",436.0,Kildare,Kildare,50360,23.1,37.4
+2020,"Clane, Kildare",222.0,Clane,Kildare,53896,24.6,38.4
+2020,"Leixlip, Kildare",87.0,Leixlip,Kildare,58149,25.9,39.1
+2020,"Newbridge, Kildare",456.0,Newbridge,Kildare,53575,24.5,35.6
+2020,"Castlecomer, Kilkenny",160.0,Castlecomer,Kilkenny,49947,17.4,21.1
+2020,"Kilkenny, Kilkenny",373.0,Kilkenny,Kilkenny,54110,22.4,31.2
+2020,"Piltown, Kilkenny",158.0,Piltown,Kilkenny,46194,21.0,27.1
+2020,"Callan-Thomastown, Kilkenny",187.0,Callan-Thomastown,Kilkenny,51120,19.1,24.7
+2021,"Borris-In-Ossory-Mountmellick, Laois",224.0,Borris-In-Ossory-Mountmellick,Laois,45467,21.0,31.5
+2021,"Portlaoise, Laois",474.0,Portlaoise,Laois,49474,21.6,31.4
+2021,"Graiguecullen -Portarlington, Laois",190.0,Graiguecullen -Portarlington,Laois,51499,20.3,26.6
+2021,"Carlow, Carlow",460.0,Carlow,Carlow,47541,24.0,35.9
+2021,"Tullow, Carlow",141.0,Tullow,Carlow,46300,17.5,22.3
+2021,"Muinebeag, Carlow",62.0,Muinebeag,Carlow,46502,18.5,13.9
+2021,"Manorhamilton, Leitrim",108.0,Manorhamilton,Leitrim,40399,15.6,22.9
+2021,"Ballinamore, Leitrim",92.0,Ballinamore,Leitrim,41374,14.4,13.8
+2021,"Carrick-On-Shannon, Leitrim",115.0,Carrick-On-Shannon,Leitrim,46104,17.7,19.5
+2021,"Newcastle West, Limerick",226.0,Newcastle West,Limerick,48515,16.6,23.4
+2021,"Adare-Rathkeale, Limerick",137.0,Adare-Rathkeale,Limerick,55724,18.7,25.4
+2021,"Cappamore-Kilmallock, Limerick",278.0,Cappamore-Kilmallock,Limerick,46324,20.0,23.4
+2021,"Limerick City West, Limerick",828.0,Limerick City West,Limerick,60320,23.8,36.0
+2021,"Limerick City North, Limerick",565.0,Limerick City North,Limerick,52681,25.9,39.3
+2021,"Limerick City East, Limerick",281.0,Limerick City East,Limerick,58928,24.0,38.3
+2021,"Granard, Longford",38.0,Granard,Longford,45120,15.4,12.0
+2021,"Ballymahon, Longford",118.0,Ballymahon,Longford,49416,18.7,26.0
+2021,"Longford, Longford",201.0,Longford,Longford,47015,17.9,23.4
+2021,"Dundalk-Carlingford, Louth",781.0,Dundalk-Carlingford,Louth,44601,24.2,35.1
+2021,"Dundalk South, Louth",938.0,Dundalk South,Louth,46343,25.0,34.8
+2021,"Ardee, Louth",347.0,Ardee,Louth,48736,22.8,33.8
+2021,"Drogheda Rural, Louth",218.0,Drogheda Rural,Louth,52602,22.1,31.6
+2021,"Drogheda Urban, Louth",913.0,Drogheda Urban,Louth,49129,24.2,35.7
+2021,"Ballina, Mayo",314.0,Ballina,Mayo,44340,18.1,26.7
+2021,"Claremorris, Mayo",223.0,Claremorris,Mayo,45926,16.0,16.9
+2021,"Castlebar, Mayo",435.0,Castlebar,Mayo,47704,19.4,27.7
+2021,"Belmullet, Mayo",80.0,Belmullet,Mayo,38848,15.8,34.1
+2021,"Westport, Mayo",109.0,Westport,Mayo,44380,21.2,31.8
+2021,"Swinford, Mayo",142.0,Swinford,Mayo,40647,16.2,20.8
+2021,"Kells, Meath",417.0,Kells,Meath,46834,20.5,29.2
+2021,"Laytown-Bettystown, Meath",374.0,Laytown-Bettystown,Meath,51367,23.8,32.7
+2021,"Ashbourne, Meath",237.0,Ashbourne,Meath,55010,25.4,38.6
+2021,"Ratoath, Meath",217.0,Ratoath,Meath,60831,26.9,42.6
+2021,"Trim, Meath",296.0,Trim,Meath,52565,24.5,36.5
+2021,"Navan, Meath",839.0,Navan,Meath,51685,24.4,37.3
+2021,"Monaghan, Monaghan",276.0,Monaghan,Monaghan,41917,17.6,24.6
+2021,"Carrickmacross-Castleblayney, Monaghan",156.0,Carrickmacross-Castleblayney,Monaghan,43376,17.1,21.2
+2021,"Ballybay-Clones, Monaghan",105.0,Ballybay-Clones,Monaghan,44302,16.1,15.3
+2021,"Birr, Offaly",207.0,Birr,Offaly,45747,18.9,25.2
+2021,"Tullamore, Offaly",435.0,Tullamore,Offaly,47754,20.3,26.1
+2021,"Edenderry, Offaly",123.0,Edenderry,Offaly,46887,20.0,27.3
+2021,"Boyle, Roscommon",249.0,Boyle,Roscommon,45026,16.3,20.0
+2021,"Roscommon, Roscommon",170.0,Roscommon,Roscommon,46872,18.2,23.4
+2021,"Athlone, Roscommon",82.0,Athlone,Roscommon,49403,16.7,17.4
+2021,"Ballymote-Tobercurry, Sligo",270.0,Ballymote-Tobercurry,Sligo,42678,17.8,23.6
+2021,"Sligo-Drumcliff, Sligo",138.0,Sligo-Drumcliff,Sligo,49270,21.4,30.7
+2021,"Sligo-Strandhill, Sligo",392.0,Sligo-Strandhill,Sligo,49790,23.3,35.5
+2021,"Cavan-Belturbet, Cavan",261.0,Cavan-Belturbet,Cavan,45980,17.4,23.7
+2021,"Bailieborough-Cootehill, Cavan",112.0,Bailieborough-Cootehill,Cavan,42951,16.2,18.4
+2021,"Ballyjamesduff, Cavan",90.0,Ballyjamesduff,Cavan,42362,16.0,20.6
+2021,"Nenagh, Tipperary",304.0,Nenagh,Tipperary,42984,18.6,24.1
+2021,"Roscrea-Templemore, Tipperary",172.0,Roscrea-Templemore,Tipperary,44741,18.4,25.9
+2021,"Carrick-On-Suir, Tipperary",188.0,Carrick-On-Suir,Tipperary,41835,16.9,16.3
+2021,"Clonmel, Tipperary",343.0,Clonmel,Tipperary,49516,17.9,23.5
+2021,"Cashel-Tipperary, Tipperary",366.0,Cashel-Tipperary,Tipperary,46704,19.7,24.0
+2021,"Newport, Tipperary",82.0,Newport,Tipperary,47502,18.4,23.5
+2021,"Thurles, Tipperary",257.0,Thurles,Tipperary,46548,17.9,21.7
+2021,"Cahir, Tipperary",85.0,Cahir,Tipperary,47542,17.3,21.2
+2021,"Dungarvan, Waterford",172.0,Dungarvan,Waterford,50231,21.3,31.2
+2021,"Portlaw-Kilmacthomas, Waterford",110.0,Portlaw-Kilmacthomas,Waterford,49241,18.0,31.4
+2021,"Lismore, Waterford",104.0,Lismore,Waterford,41728,18.2,27.3
+2021,"Tramore-Waterford City West, Waterford",714.0,Tramore-Waterford City West,Waterford,45552,24.5,38.8
+2021,"Waterford City South, Waterford",449.0,Waterford City South,Waterford,48101,26.9,43.7
+2021,"Waterford City East, Waterford",299.0,Waterford City East,Waterford,49998,20.3,26.4
+2021,"Athlone, Westmeath",297.0,Athlone,Westmeath,51259,22.4,32.6
+2021,"Moate, Westmeath",133.0,Moate,Westmeath,45844,21.8,34.5
+2021,"Kinnegad, Westmeath",162.0,Kinnegad,Westmeath,46670,17.4,16.6
+2021,"Mullingar, Westmeath",340.0,Mullingar,Westmeath,51704,22.4,30.2
+2021,"Gorey, Wexford",287.0,Gorey,Wexford,44322,22.1,33.8
+2021,"Kilmuckridge, Wexford",85.0,Kilmuckridge,Wexford,42631,17.7,24.3
+2021,"New Ross, Wexford",300.0,New Ross,Wexford,43581,18.4,25.1
+2021,"Rosslare, Wexford",165.0,Rosslare,Wexford,43101,19.2,26.3
+2021,"Wexford, Wexford",371.0,Wexford,Wexford,47330,21.1,26.7
+2021,"Enniscorthy, Wexford",284.0,Enniscorthy,Wexford,44953,20.4,30.0
+2021,"Baltinglass, Wicklow",285.0,Baltinglass,Wicklow,45542,23.8,37.8
+2021,"Bray West, Wicklow",74.0,Bray West,Wicklow,59135,27.4,40.6
+2021,"Greystones, Wicklow",179.0,Greystones,Wicklow,58560,25.9,38.5
+2021,"Wicklow, Wicklow",347.0,Wicklow,Wicklow,48764,24.5,38.4
+2021,"Arklow, Wicklow",711.0,Arklow,Wicklow,43790,24.1,37.3
+2021,"Bray East, Wicklow",181.0,Bray East,Wicklow,55003,27.8,46.0
+2021,"Rush-Lusk, Fingal",340.0,Rush-Lusk,Fingal,54212,26.9,42.9
+2021,"Swords, Fingal",833.0,Swords,Fingal,59046,28.9,46.5
+2021,"Blanchardstown-Mulhuddart, Fingal",1009.0,Blanchardstown-Mulhuddart,Fingal,56261,26.6,40.5
+2021,"Castleknock, Fingal",688.0,Castleknock,Fingal,67900,26.0,39.2
+2021,"Howth-Malahide, Fingal",528.0,Howth-Malahide,Fingal,63297,29.5,48.5
+2021,"Stillorgan, Dún Laoghaire-Rathdown",73.0,Stillorgan,Dún Laoghaire-Rathdown,72329,27.7,44.6
+2021,"Dundrum, Dún Laoghaire-Rathdown",146.0,Dundrum,Dún Laoghaire-Rathdown,67292,27.9,45.7
+2021,"Glencullen-Sandyford, Dún Laoghaire-Rathdown",364.0,Glencullen-Sandyford,Dún Laoghaire-Rathdown,69609,28.5,46.6
+2021,"Killiney-Shankill, Dún Laoghaire-Rathdown",267.0,Killiney-Shankill,Dún Laoghaire-Rathdown,65660,27.9,44.4
+2021,"Dún Laoghaire, Dún Laoghaire-Rathdown",318.0,Dún Laoghaire,Dún Laoghaire-Rathdown,63051,29.3,48.4
+2021,"Blackrock, Dún Laoghaire-Rathdown",118.0,Blackrock,Dún Laoghaire-Rathdown,67839,29.1,47.7
+2021,"Lucan, South Dublin",599.0,Lucan,South Dublin,60221,26.6,42.9
+2021,"Tallaght Central, South Dublin",1214.0,Tallaght Central,South Dublin,49739,28.2,47.3
+2021,"Rathfarnham-Templeogue, South Dublin",213.0,Rathfarnham-Templeogue,South Dublin,63746,26.7,40.3
+2021,"Firhouse-Bohernabreena, South Dublin",388.0,Firhouse-Bohernabreena,South Dublin,59457,26.7,42.4
+2021,"Tallaght South, South Dublin",940.0,Tallaght South,South Dublin,53151,26.3,37.6
+2021,"Clondalkin, South Dublin",1120.0,Clondalkin,South Dublin,54074,26.4,40.4
+2021,"Balbriggan, Fingal",845.0,Balbriggan,Fingal,52273,25.8,40.2
+2021,"Ongar, Fingal",859.0,Ongar,Fingal,54181,27.5,42.5
+2021,"Palmerstown-Fonthill, South Dublin",681.0,Palmerstown-Fonthill,South Dublin,53529,27.6,44.6
+2021,"Ballymun-Finglas, Dublin City",937.0,Ballymun-Finglas,Dublin City,50912,28.6,46.4
+2021,"Cabra-Glasnevin, Dublin City",1028.0,Cabra-Glasnevin,Dublin City,62882,29.2,47.8
+2021,"Ballyfermot-Drimnagh, Dublin City",748.0,Ballyfermot-Drimnagh,Dublin City,58965,28.4,45.9
+2021,"Kimmage-Rathmines, Dublin City",807.0,Kimmage-Rathmines,Dublin City,67803,29.2,47.7
+2021,"Pembroke, Dublin City",302.0,Pembroke,Dublin City,75986,28.0,44.6
+2021,"South East Inner City, Dublin City",333.0,South East Inner City,Dublin City,75165,29.2,48.1
+2021,"North Inner City, Dublin City",1577.0,North Inner City,Dublin City,61768,31.1,53.1
+2021,"Clontarf, Dublin City",509.0,Clontarf,Dublin City,64296,28.1,44.8
+2021,"Donaghmede, Dublin City",637.0,Donaghmede,Dublin City,52664,27.0,42.4
+2021,"Artane-Whitehall, Dublin City",615.0,Artane-Whitehall,Dublin City,53889,27.8,43.9
+2021,"South West Inner City, Dublin City",955.0,South West Inner City,Dublin City,64666,30.6,51.7
+2021,"Ennistimon, Clare",151.0,Ennistimon,Clare,41868,20.6,28.1
+2021,"Killaloe, Clare",155.0,Killaloe,Clare,43675,17.0,18.9
+2021,"Shannon, Clare",180.0,Shannon,Clare,51179,18.5,20.1
+2021,"Ennis, Clare",574.0,Ennis,Clare,47654,17.5,22.6
+2021,"Kilrush, Clare",223.0,Kilrush,Clare,42447,15.5,17.7
+2021,"Kanturk, Cork County",340.0,Kanturk,Cork County,48744,19.2,26.0
+2021,"Fermoy, Cork County",413.0,Fermoy,Cork County,52729,18.1,25.9
+2021,"Midleton, Cork County",648.0,Midleton,Cork County,52316,22.3,32.2
+2021,"Carrigaline, Cork County",238.0,Carrigaline,Cork County,55667,22.5,32.3
+2021,"Cobh, Cork County",377.0,Cobh,Cork County,58884,22.2,30.8
+2021,"Bandon-Kinsale, Cork County",385.0,Bandon-Kinsale,Cork County,52926,21.7,29.0
+2021,"Bantry-West Cork, Cork County",348.0,Bantry-West Cork,Cork County,38206,21.8,34.8
+2021,"Skibbereen-West Cork, Cork County",517.0,Skibbereen-West Cork,Cork County,44461,21.9,34.5
+2021,"Macroom, Cork County",222.0,Macroom,Cork County,55008,18.8,22.7
+2021,"Mallow, Cork County",538.0,Mallow,Cork County,48158,23.3,36.4
+2021,"Cork City North West, Cork City",644.0,Cork City North West,Cork City,54090,27.2,42.6
+2021,"Cork City North East, Cork City",664.0,Cork City North East,Cork City,57212,25.7,37.8
+2021,"Cork City South East, Cork City",351.0,Cork City South East,Cork City,60468,22.7,30.1
+2021,"Cork City South Central, Cork City",568.0,Cork City South Central,Cork City,59072,26.8,40.5
+2021,"Cork City South West, Cork City",419.0,Cork City South West,Cork City,60456,22.2,30.2
+2021,"Glenties, Donegal",107.0,Glenties,Donegal,41014,18.5,28.6
+2021,"Milford, Donegal",98.0,Milford,Donegal,38367,16.3,20.4
+2021,"Carndonagh, Donegal",185.0,Carndonagh,Donegal,33891,13.4,18.2
+2021,"Buncrana, Donegal",237.0,Buncrana,Donegal,32384,18.2,24.1
+2021,"Donegal, Donegal",222.0,Donegal,Donegal,37123,16.9,21.2
+2021,"Letterkenny, Donegal",630.0,Letterkenny,Donegal,42628,19.9,25.0
+2021,"Lifford-Stranorlar, Donegal",277.0,Lifford-Stranorlar,Donegal,36440,16.8,22.6
+2021,"Conamara North, Galway County",163.0,Conamara North,Galway County,45923,23.5,35.7
+2021,"Tuam, Galway County",472.0,Tuam,Galway County,47301,18.7,25.9
+2021,"Ballinasloe, Galway County",295.0,Ballinasloe,Galway County,47742,14.2,17.6
+2021,"Loughrea, Galway County",286.0,Loughrea,Galway County,50508,17.7,26.5
+2021,"Athenry-Oranmore, Galway County",270.0,Athenry-Oranmore,Galway County,52456,20.6,27.4
+2021,"Gort-Kinvara, Galway County",199.0,Gort-Kinvara,Galway County,53039,20.1,23.9
+2021,"Conamara South, Galway County",180.0,Conamara South,Galway County,53016,20.4,29.8
+2021,"Galway City West, Galway City",346.0,Galway City West,Galway City,62434,24.7,36.6
+2021,"Galway City Central, Galway City",354.0,Galway City Central,Galway City,56400,28.0,45.2
+2021,"Galway City East, Galway City",713.0,Galway City East,Galway City,56934,22.5,32.1
+2021,"Listowel, Kerry",198.0,Listowel,Kerry,43305,17.3,19.2
+2021,"Castleisland, Kerry",100.0,Castleisland,Kerry,44049,14.5,14.4
+2021,"Killarney, Kerry",230.0,Killarney,Kerry,46270,22.0,32.9
+2021,"Kenmare, Kerry",166.0,Kenmare,Kerry,41744,19.7,30.0
+2021,"Corca Dhuibhne, Kerry",90.0,Corca Dhuibhne,Kerry,42976,19.4,27.9
+2021,"Tralee, Kerry",892.0,Tralee,Kerry,47750,21.0,32.3
+2021,"Maynooth, Kildare",239.0,Maynooth,Kildare,61436,27.7,45.3
+2021,"Celbridge, Kildare",205.0,Celbridge,Kildare,55233,25.0,37.9
+2021,"Naas, Kildare",363.0,Naas,Kildare,56714,24.6,37.2
+2021,"Athy, Kildare",500.0,Athy,Kildare,47331,20.8,31.3
+2021,"Kildare, Kildare",396.0,Kildare,Kildare,50360,23.1,37.4
+2021,"Clane, Kildare",201.0,Clane,Kildare,53896,24.6,38.4
+2021,"Leixlip, Kildare",80.0,Leixlip,Kildare,58149,25.9,39.1
+2021,"Newbridge, Kildare",457.0,Newbridge,Kildare,53575,24.5,35.6
+2021,"Castlecomer, Kilkenny",154.0,Castlecomer,Kilkenny,49947,17.4,21.1
+2021,"Kilkenny, Kilkenny",344.0,Kilkenny,Kilkenny,54110,22.4,31.2
+2021,"Piltown, Kilkenny",140.0,Piltown,Kilkenny,46194,21.0,27.1
+2021,"Callan-Thomastown, Kilkenny",169.0,Callan-Thomastown,Kilkenny,51120,19.1,24.7
+2022,"Borris-In-Ossory-Mountmellick, Laois",207.0,Borris-In-Ossory-Mountmellick,Laois,45467,21.0,31.5
+2022,"Portlaoise, Laois",458.0,Portlaoise,Laois,49474,21.6,31.4
+2022,"Graiguecullen -Portarlington, Laois",171.0,Graiguecullen -Portarlington,Laois,51499,20.3,26.6
+2022,"Carlow, Carlow",414.0,Carlow,Carlow,47541,24.0,35.9
+2022,"Tullow, Carlow",134.0,Tullow,Carlow,46300,17.5,22.3
+2022,"Muinebeag, Carlow",56.0,Muinebeag,Carlow,46502,18.5,13.9
+2022,"Manorhamilton, Leitrim",107.0,Manorhamilton,Leitrim,40399,15.6,22.9
+2022,"Ballinamore, Leitrim",79.0,Ballinamore,Leitrim,41374,14.4,13.8
+2022,"Carrick-On-Shannon, Leitrim",102.0,Carrick-On-Shannon,Leitrim,46104,17.7,19.5
+2022,"Newcastle West, Limerick",228.0,Newcastle West,Limerick,48515,16.6,23.4
+2022,"Adare-Rathkeale, Limerick",123.0,Adare-Rathkeale,Limerick,55724,18.7,25.4
+2022,"Cappamore-Kilmallock, Limerick",269.0,Cappamore-Kilmallock,Limerick,46324,20.0,23.4
+2022,"Limerick City West, Limerick",758.0,Limerick City West,Limerick,60320,23.8,36.0
+2022,"Limerick City North, Limerick",513.0,Limerick City North,Limerick,52681,25.9,39.3
+2022,"Limerick City East, Limerick",253.0,Limerick City East,Limerick,58928,24.0,38.3
+2022,"Granard, Longford",32.0,Granard,Longford,45120,15.4,12.0
+2022,"Ballymahon, Longford",111.0,Ballymahon,Longford,49416,18.7,26.0
+2022,"Longford, Longford",182.0,Longford,Longford,47015,17.9,23.4
+2022,"Dundalk-Carlingford, Louth",750.0,Dundalk-Carlingford,Louth,44601,24.2,35.1
+2022,"Dundalk South, Louth",875.0,Dundalk South,Louth,46343,25.0,34.8
+2022,"Ardee, Louth",328.0,Ardee,Louth,48736,22.8,33.8
+2022,"Drogheda Rural, Louth",205.0,Drogheda Rural,Louth,52602,22.1,31.6
+2022,"Drogheda Urban, Louth",892.0,Drogheda Urban,Louth,49129,24.2,35.7
+2022,"Ballina, Mayo",304.0,Ballina,Mayo,44340,18.1,26.7
+2022,"Claremorris, Mayo",224.0,Claremorris,Mayo,45926,16.0,16.9
+2022,"Castlebar, Mayo",386.0,Castlebar,Mayo,47704,19.4,27.7
+2022,"Belmullet, Mayo",70.0,Belmullet,Mayo,38848,15.8,34.1
+2022,"Westport, Mayo",94.0,Westport,Mayo,44380,21.2,31.8
+2022,"Swinford, Mayo",133.0,Swinford,Mayo,40647,16.2,20.8
+2022,"Kells, Meath",419.0,Kells,Meath,46834,20.5,29.2
+2022,"Laytown-Bettystown, Meath",364.0,Laytown-Bettystown,Meath,51367,23.8,32.7
+2022,"Ashbourne, Meath",206.0,Ashbourne,Meath,55010,25.4,38.6
+2022,"Ratoath, Meath",196.0,Ratoath,Meath,60831,26.9,42.6
+2022,"Trim, Meath",256.0,Trim,Meath,52565,24.5,36.5
+2022,"Navan, Meath",775.0,Navan,Meath,51685,24.4,37.3
+2022,"Monaghan, Monaghan",265.0,Monaghan,Monaghan,41917,17.6,24.6
+2022,"Carrickmacross-Castleblayney, Monaghan",129.0,Carrickmacross-Castleblayney,Monaghan,43376,17.1,21.2
+2022,"Ballybay-Clones, Monaghan",104.0,Ballybay-Clones,Monaghan,44302,16.1,15.3
+2022,"Birr, Offaly",169.0,Birr,Offaly,45747,18.9,25.2
+2022,"Tullamore, Offaly",368.0,Tullamore,Offaly,47754,20.3,26.1
+2022,"Edenderry, Offaly",109.0,Edenderry,Offaly,46887,20.0,27.3
+2022,"Boyle, Roscommon",237.0,Boyle,Roscommon,45026,16.3,20.0
+2022,"Roscommon, Roscommon",168.0,Roscommon,Roscommon,46872,18.2,23.4
+2022,"Athlone, Roscommon",70.0,Athlone,Roscommon,49403,16.7,17.4
+2022,"Ballymote-Tobercurry, Sligo",266.0,Ballymote-Tobercurry,Sligo,42678,17.8,23.6
+2022,"Sligo-Drumcliff, Sligo",131.0,Sligo-Drumcliff,Sligo,49270,21.4,30.7
+2022,"Sligo-Strandhill, Sligo",367.0,Sligo-Strandhill,Sligo,49790,23.3,35.5
+2022,"Cavan-Belturbet, Cavan",217.0,Cavan-Belturbet,Cavan,45980,17.4,23.7
+2022,"Bailieborough-Cootehill, Cavan",101.0,Bailieborough-Cootehill,Cavan,42951,16.2,18.4
+2022,"Ballyjamesduff, Cavan",74.0,Ballyjamesduff,Cavan,42362,16.0,20.6
+2022,"Nenagh, Tipperary",283.0,Nenagh,Tipperary,42984,18.6,24.1
+2022,"Roscrea-Templemore, Tipperary",167.0,Roscrea-Templemore,Tipperary,44741,18.4,25.9
+2022,"Carrick-On-Suir, Tipperary",168.0,Carrick-On-Suir,Tipperary,41835,16.9,16.3
+2022,"Clonmel, Tipperary",325.0,Clonmel,Tipperary,49516,17.9,23.5
+2022,"Cashel-Tipperary, Tipperary",354.0,Cashel-Tipperary,Tipperary,46704,19.7,24.0
+2022,"Newport, Tipperary",77.0,Newport,Tipperary,47502,18.4,23.5
+2022,"Thurles, Tipperary",213.0,Thurles,Tipperary,46548,17.9,21.7
+2022,"Cahir, Tipperary",79.0,Cahir,Tipperary,47542,17.3,21.2
+2022,"Dungarvan, Waterford",159.0,Dungarvan,Waterford,50231,21.3,31.2
+2022,"Portlaw-Kilmacthomas, Waterford",110.0,Portlaw-Kilmacthomas,Waterford,49241,18.0,31.4
+2022,"Lismore, Waterford",98.0,Lismore,Waterford,41728,18.2,27.3
+2022,"Tramore-Waterford City West, Waterford",623.0,Tramore-Waterford City West,Waterford,45552,24.5,38.8
+2022,"Waterford City South, Waterford",393.0,Waterford City South,Waterford,48101,26.9,43.7
+2022,"Waterford City East, Waterford",268.0,Waterford City East,Waterford,49998,20.3,26.4
+2022,"Athlone, Westmeath",287.0,Athlone,Westmeath,51259,22.4,32.6
+2022,"Moate, Westmeath",134.0,Moate,Westmeath,45844,21.8,34.5
+2022,"Kinnegad, Westmeath",167.0,Kinnegad,Westmeath,46670,17.4,16.6
+2022,"Mullingar, Westmeath",338.0,Mullingar,Westmeath,51704,22.4,30.2
+2022,"Gorey, Wexford",265.0,Gorey,Wexford,44322,22.1,33.8
+2022,"Kilmuckridge, Wexford",78.0,Kilmuckridge,Wexford,42631,17.7,24.3
+2022,"New Ross, Wexford",296.0,New Ross,Wexford,43581,18.4,25.1
+2022,"Rosslare, Wexford",143.0,Rosslare,Wexford,43101,19.2,26.3
+2022,"Wexford, Wexford",299.0,Wexford,Wexford,47330,21.1,26.7
+2022,"Enniscorthy, Wexford",271.0,Enniscorthy,Wexford,44953,20.4,30.0
+2022,"Baltinglass, Wicklow",277.0,Baltinglass,Wicklow,45542,23.8,37.8
+2022,"Bray West, Wicklow",73.0,Bray West,Wicklow,59135,27.4,40.6
+2022,"Greystones, Wicklow",164.0,Greystones,Wicklow,58560,25.9,38.5
+2022,"Wicklow, Wicklow",312.0,Wicklow,Wicklow,48764,24.5,38.4
+2022,"Arklow, Wicklow",658.0,Arklow,Wicklow,43790,24.1,37.3
+2022,"Bray East, Wicklow",174.0,Bray East,Wicklow,55003,27.8,46.0
+2022,"Rush-Lusk, Fingal",345.0,Rush-Lusk,Fingal,54212,26.9,42.9
+2022,"Swords, Fingal",874.0,Swords,Fingal,59046,28.9,46.5
+2022,"Blanchardstown-Mulhuddart, Fingal",1035.0,Blanchardstown-Mulhuddart,Fingal,56261,26.6,40.5
+2022,"Castleknock, Fingal",687.0,Castleknock,Fingal,67900,26.0,39.2
+2022,"Howth-Malahide, Fingal",536.0,Howth-Malahide,Fingal,63297,29.5,48.5
+2022,"Stillorgan, Dún Laoghaire-Rathdown",68.0,Stillorgan,Dún Laoghaire-Rathdown,72329,27.7,44.6
+2022,"Dundrum, Dún Laoghaire-Rathdown",142.0,Dundrum,Dún Laoghaire-Rathdown,67292,27.9,45.7
+2022,"Glencullen-Sandyford, Dún Laoghaire-Rathdown",353.0,Glencullen-Sandyford,Dún Laoghaire-Rathdown,69609,28.5,46.6
+2022,"Killiney-Shankill, Dún Laoghaire-Rathdown",252.0,Killiney-Shankill,Dún Laoghaire-Rathdown,65660,27.9,44.4
+2022,"Dún Laoghaire, Dún Laoghaire-Rathdown",305.0,Dún Laoghaire,Dún Laoghaire-Rathdown,63051,29.3,48.4
+2022,"Blackrock, Dún Laoghaire-Rathdown",121.0,Blackrock,Dún Laoghaire-Rathdown,67839,29.1,47.7
+2022,"Lucan, South Dublin",579.0,Lucan,South Dublin,60221,26.6,42.9
+2022,"Tallaght Central, South Dublin",1181.0,Tallaght Central,South Dublin,49739,28.2,47.3
+2022,"Rathfarnham-Templeogue, South Dublin",201.0,Rathfarnham-Templeogue,South Dublin,63746,26.7,40.3
+2022,"Firhouse-Bohernabreena, South Dublin",380.0,Firhouse-Bohernabreena,South Dublin,59457,26.7,42.4
+2022,"Tallaght South, South Dublin",944.0,Tallaght South,South Dublin,53151,26.3,37.6
+2022,"Clondalkin, South Dublin",1125.0,Clondalkin,South Dublin,54074,26.4,40.4
+2022,"Balbriggan, Fingal",875.0,Balbriggan,Fingal,52273,25.8,40.2
+2022,"Ongar, Fingal",864.0,Ongar,Fingal,54181,27.5,42.5
+2022,"Palmerstown-Fonthill, South Dublin",671.0,Palmerstown-Fonthill,South Dublin,53529,27.6,44.6
+2022,"Ballymun-Finglas, Dublin City",933.0,Ballymun-Finglas,Dublin City,50912,28.6,46.4
+2022,"Cabra-Glasnevin, Dublin City",996.0,Cabra-Glasnevin,Dublin City,62882,29.2,47.8
+2022,"Ballyfermot-Drimnagh, Dublin City",746.0,Ballyfermot-Drimnagh,Dublin City,58965,28.4,45.9
+2022,"Kimmage-Rathmines, Dublin City",804.0,Kimmage-Rathmines,Dublin City,67803,29.2,47.7
+2022,"Pembroke, Dublin City",303.0,Pembroke,Dublin City,75986,28.0,44.6
+2022,"South East Inner City, Dublin City",332.0,South East Inner City,Dublin City,75165,29.2,48.1
+2022,"North Inner City, Dublin City",1543.0,North Inner City,Dublin City,61768,31.1,53.1
+2022,"Clontarf, Dublin City",492.0,Clontarf,Dublin City,64296,28.1,44.8
+2022,"Donaghmede, Dublin City",707.0,Donaghmede,Dublin City,52664,27.0,42.4
+2022,"Artane-Whitehall, Dublin City",599.0,Artane-Whitehall,Dublin City,53889,27.8,43.9
+2022,"South West Inner City, Dublin City",960.0,South West Inner City,Dublin City,64666,30.6,51.7
+2022,"Ennistimon, Clare",141.0,Ennistimon,Clare,41868,20.6,28.1
+2022,"Killaloe, Clare",129.0,Killaloe,Clare,43675,17.0,18.9
+2022,"Shannon, Clare",168.0,Shannon,Clare,51179,18.5,20.1
+2022,"Ennis, Clare",510.0,Ennis,Clare,47654,17.5,22.6
+2022,"Kilrush, Clare",203.0,Kilrush,Clare,42447,15.5,17.7
+2022,"Kanturk, Cork County",334.0,Kanturk,Cork County,48744,19.2,26.0
+2022,"Fermoy, Cork County",427.0,Fermoy,Cork County,52729,18.1,25.9
+2022,"Midleton, Cork County",622.0,Midleton,Cork County,52316,22.3,32.2
+2022,"Carrigaline, Cork County",219.0,Carrigaline,Cork County,55667,22.5,32.3
+2022,"Cobh, Cork County",353.0,Cobh,Cork County,58884,22.2,30.8
+2022,"Bandon-Kinsale, Cork County",376.0,Bandon-Kinsale,Cork County,52926,21.7,29.0
+2022,"Bantry-West Cork, Cork County",344.0,Bantry-West Cork,Cork County,38206,21.8,34.8
+2022,"Skibbereen-West Cork, Cork County",495.0,Skibbereen-West Cork,Cork County,44461,21.9,34.5
+2022,"Macroom, Cork County",218.0,Macroom,Cork County,55008,18.8,22.7
+2022,"Mallow, Cork County",539.0,Mallow,Cork County,48158,23.3,36.4
+2022,"Cork City North West, Cork City",577.0,Cork City North West,Cork City,54090,27.2,42.6
+2022,"Cork City North East, Cork City",612.0,Cork City North East,Cork City,57212,25.7,37.8
+2022,"Cork City South East, Cork City",324.0,Cork City South East,Cork City,60468,22.7,30.1
+2022,"Cork City South Central, Cork City",539.0,Cork City South Central,Cork City,59072,26.8,40.5
+2022,"Cork City South West, Cork City",396.0,Cork City South West,Cork City,60456,22.2,30.2
+2022,"Glenties, Donegal",97.0,Glenties,Donegal,41014,18.5,28.6
+2022,"Milford, Donegal",103.0,Milford,Donegal,38367,16.3,20.4
+2022,"Carndonagh, Donegal",182.0,Carndonagh,Donegal,33891,13.4,18.2
+2022,"Buncrana, Donegal",229.0,Buncrana,Donegal,32384,18.2,24.1
+2022,"Donegal, Donegal",201.0,Donegal,Donegal,37123,16.9,21.2
+2022,"Letterkenny, Donegal",612.0,Letterkenny,Donegal,42628,19.9,25.0
+2022,"Lifford-Stranorlar, Donegal",275.0,Lifford-Stranorlar,Donegal,36440,16.8,22.6
+2022,"Conamara North, Galway County",147.0,Conamara North,Galway County,45923,23.5,35.7
+2022,"Tuam, Galway County",468.0,Tuam,Galway County,47301,18.7,25.9
+2022,"Ballinasloe, Galway County",288.0,Ballinasloe,Galway County,47742,14.2,17.6
+2022,"Loughrea, Galway County",304.0,Loughrea,Galway County,50508,17.7,26.5
+2022,"Athenry-Oranmore, Galway County",272.0,Athenry-Oranmore,Galway County,52456,20.6,27.4
+2022,"Gort-Kinvara, Galway County",192.0,Gort-Kinvara,Galway County,53039,20.1,23.9
+2022,"Conamara South, Galway County",182.0,Conamara South,Galway County,53016,20.4,29.8
+2022,"Galway City West, Galway City",338.0,Galway City West,Galway City,62434,24.7,36.6
+2022,"Galway City Central, Galway City",364.0,Galway City Central,Galway City,56400,28.0,45.2
+2022,"Galway City East, Galway City",726.0,Galway City East,Galway City,56934,22.5,32.1
+2022,"Listowel, Kerry",158.0,Listowel,Kerry,43305,17.3,19.2
+2022,"Castleisland, Kerry",101.0,Castleisland,Kerry,44049,14.5,14.4
+2022,"Killarney, Kerry",250.0,Killarney,Kerry,46270,22.0,32.9
+2022,"Kenmare, Kerry",177.0,Kenmare,Kerry,41744,19.7,30.0
+2022,"Corca Dhuibhne, Kerry",84.0,Corca Dhuibhne,Kerry,42976,19.4,27.9
+2022,"Tralee, Kerry",836.0,Tralee,Kerry,47750,21.0,32.3
+2022,"Maynooth, Kildare",199.0,Maynooth,Kildare,61436,27.7,45.3
+2022,"Celbridge, Kildare",184.0,Celbridge,Kildare,55233,25.0,37.9
+2022,"Naas, Kildare",314.0,Naas,Kildare,56714,24.6,37.2
+2022,"Athy, Kildare",444.0,Athy,Kildare,47331,20.8,31.3
+2022,"Kildare, Kildare",348.0,Kildare,Kildare,50360,23.1,37.4
+2022,"Clane, Kildare",179.0,Clane,Kildare,53896,24.6,38.4
+2022,"Leixlip, Kildare",70.0,Leixlip,Kildare,58149,25.9,39.1
+2022,"Newbridge, Kildare",418.0,Newbridge,Kildare,53575,24.5,35.6
+2022,"Castlecomer, Kilkenny",140.0,Castlecomer,Kilkenny,49947,17.4,21.1
+2022,"Kilkenny, Kilkenny",296.0,Kilkenny,Kilkenny,54110,22.4,31.2
+2022,"Piltown, Kilkenny",131.0,Piltown,Kilkenny,46194,21.0,27.1
+2022,"Callan-Thomastown, Kilkenny",157.0,Callan-Thomastown,Kilkenny,51120,19.1,24.7

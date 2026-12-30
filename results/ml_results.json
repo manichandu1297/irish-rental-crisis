@@ -1,0 +1,96 @@
+{
+  "target": "RTB cell-average monthly rent (EUR), not a listing price",
+  "rows_modelled": 131137,
+  "quarters_total": 42,
+  "features": 10,
+  "location_encoding": "target encoding fitted on train only, smoothing m=20",
+  "note": "Headline metrics are the time-based split; encoding, cap and scaling are fitted on the training period only.",
+  "splits": [
+    {
+      "split": "time (latest 8 quarters as test)",
+      "n_train": 115491,
+      "n_test": 15646,
+      "train_quarters": [
+        "2015Q1",
+        "2023Q2"
+      ],
+      "test_quarters": [
+        "2023Q3",
+        "2025Q2"
+      ],
+      "outlier_cap_eur_train_only": [
+        -340.67,
+        2476.61
+      ],
+      "models": {
+        "Naive location-mean baseline": {
+          "MAE_eur": 378.04,
+          "RMSE_eur": 444.13,
+          "R2_euro_scale": 0.2027,
+          "R2_log_scale": -0.144
+        },
+        "Linear Regression": {
+          "MAE_eur": 183.13,
+          "RMSE_eur": 278.45,
+          "R2_euro_scale": 0.6866,
+          "R2_log_scale": 0.7829
+        },
+        "Random Forest": {
+          "MAE_eur": 157.87,
+          "RMSE_eur": 204.99,
+          "R2_euro_scale": 0.8302,
+          "R2_log_scale": 0.822
+        },
+        "XGBoost": {
+          "MAE_eur": 152.07,
+          "RMSE_eur": 200.54,
+          "R2_euro_scale": 0.8374,
+          "R2_log_scale": 0.8256
+        }
+      }
+    },
+    {
+      "split": "random 80/20 (comparison only)",
+      "n_train": 104909,
+      "n_test": 26228,
+      "train_quarters": [
+        "2015Q1",
+        "2025Q2"
+      ],
+      "test_quarters": [
+        "2015Q1",
+        "2025Q2"
+      ],
+      "outlier_cap_eur_train_only": [
+        -325.6,
+        2531.88
+      ],
+      "models": {
+        "Naive location-mean baseline": {
+          "MAE_eur": 211.15,
+          "RMSE_eur": 289.64,
+          "R2_euro_scale": 0.6824,
+          "R2_log_scale": 0.6981
+        },
+        "Linear Regression": {
+          "MAE_eur": 137.39,
+          "RMSE_eur": 211.77,
+          "R2_euro_scale": 0.8302,
+          "R2_log_scale": 0.8851
+        },
+        "Random Forest": {
+          "MAE_eur": 57.65,
+          "RMSE_eur": 103.61,
+          "R2_euro_scale": 0.9594,
+          "R2_log_scale": 0.977
+        },
+        "XGBoost": {
+          "MAE_eur": 65.01,
+          "RMSE_eur": 109.68,
+          "R2_euro_scale": 0.9545,
+          "R2_log_scale": 0.9711
+        }
+      }
+    }
+  ]
+}
