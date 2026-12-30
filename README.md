@@ -151,3 +151,22 @@ Is_Dublin, 5 property-type dummies).
   county-level Prophet forecasts have no holdout validation.
 - SQL warehouse has no PK/FK constraints; tables are rebuilt from staging
   on each run.
+
+## Roadmap
+
+Planned enhancements, not yet built:
+
+- **Azure data pipeline** — Azure Data Factory ingesting RTB/CSO releases
+  into ADLS Gen2 (bronze/silver/gold), modelled into a SQL warehouse
+  feeding the Power BI dashboard.
+- **Automated quarterly refresh** — scheduled pipeline runs with
+  data-quality checks as new RTB quarters are published.
+- **RAG chatbot** — question answering over Irish housing policy
+  documents (RTB reports, HAP rules, rent pressure zone legislation),
+  with answers grounded in retrieved passages and cited sources.
+- **ML prediction API** — the rent model served behind a FastAPI
+  endpoint, containerised with Docker.
+- **Streamlit app** — interactive explorer for county/location rents,
+  affordability and forecasts.
+- **Additional dashboard pages** — population context, landlord income
+  and LEA-level affordability.
